@@ -1,0 +1,1127 @@
+server_name,server_description,server_description_chars,server_description_words,server_has_description,tool_count,raw_tool_count
+12306_mcp_server,Provide a server implementation that integrates with the 12306 railway system to expose data and tools via the Model Context Protocol. Enable clients to interact with railway-related resources and actions through a standardized MCP interface. Simplify access to railway information and operations for LLM-based applications.,324,47,True,188,358
+12306_ticket_search_server,"Provide a simple API interface to search and filter 12306 train tickets, including direct, transfer, and stopover queries. Enable large language models to access real-time 12306 ticket information efficiently. Enhance user experience by integrating comprehensive train ticket search capabilities.",296,40,True,546,1384
+7pace_timetracker_integration_server,"Enable seamless time tracking and reporting for Azure DevOps work items by integrating with 7pace Timetracker. Log, retrieve, update, and delete time entries, and generate detailed reports to streamline your project management and billing workflows. Simplify time management with direct access to 7pace activity types and Azure DevOps data through a standardized MCP interface.",377,54,True,325,2152
+a11y-mcp,An MCP (Model Context Protocol) server for performing accessibility audits on webpages using axe-core. Use the results in an agentic loop with your favorite AI assistants (Cline/Cursor/GH Copilot) and let them fix a11y issues for you!,234,39,True,5,10
+a2a_bridge_2,,0,0,False,52,72
+aaaaaa_mcp_server,"Provide a Python-based MCP server that exposes tools, resources, and prompts to integrate with LLM applications. Enable dynamic interaction with external data and actions through a standardized JSON-RPC interface. Facilitate seamless extension of LLM capabilities with custom context and operations.",299,42,True,2,366
+ableton_live_integration,"Connect Claude AI to Ableton Live for prompt-assisted music production and track manipulation. Control MIDI and audio tracks, create clips, and manage sessions seamlessly with AI assistance.",190,28,True,8,2110
+academic_author_network,"Analyze academic author networks and research collaborations to discover co-authors, extract research keywords, and explore second-degree connections. Aggregate data from multiple academic APIs to provide comprehensive insights. Enhance research understanding with efficient, cached, and rate-limited API interactions.",318,40,True,0,522
+activecampaign,,0,0,False,60,201
+add_numbers_server,Perform accurate addition calculations through a simple server. Connect your large language models or other clients to execute integer and floating-point arithmetic seamlessly. Enjoy flexible transport options with standard input/output or server-sent events for enhanced integration.,284,39,True,0,1634
+adobe_commerce_dev_mcp,This project implements a Model Context Protocol (MCP) server that interacts with Adobe Commerce. This protocol supports various tools to interact with Adobe Commerce GraphQL APIs.,180,26,True,3,10
+aerodatabox,"AeroDataBox is a comprehensive aviation and flights MCP server designed for small to medium businesses, individual developers, researchers, and students.",153,20,True,47,50
+after_effects_mcp_server,"Control Adobe After Effects through a standardized protocol to automate composition creation, layer management, and animation. Enable AI assistants and custom applications to interact with After Effects for dynamic video editing workflows. Simplify complex animation tasks by programmatically setting keyframes and expressions.",327,42,True,12,1687
+agent_knowledge,,0,0,False,105,162
+agentops,,0,0,False,6,19
+agentql-mcp,AgentQL MCP Server is a Model Context Protocol server that integrates AgentQL's data extraction capabilities.,109,16,True,119,134
+agentset,An open-source platform for Retrieval-Augmented Generation (RAG).,65,9,True,127,246
+agora_mcp,,0,0,False,127,219
+ahrefs1,The Ahrefs1 MCP Server provides a comprehensive suite of SEO tools designed to enhance website visibility and improve search engine rankings.,141,21,True,227,268
+ai-news-global,"AI News Global MCP Server provides real-time, AI-driven global news updates.",76,13,True,7,10
+aider-mcp-server,"Aider MCP Server is an experimental model context protocol server designed to offload AI coding tasks to Aider, enhancing development efficiency and flexibility.",161,23,True,8,10
+aim_guard,Provide AI-powered security analysis and safety instruction tools to protect AI agents during MCP interactions. Analyze text content for harmful or inappropriate material and enhance user prompts with security instructions. Ensure safer AI interactions with contextual security guidelines and real-time threat detection.,320,44,True,0,649
+air-quality,"The 'air-quality' MCP server provides comprehensive air quality information for any location worldwide, including current, forecasted, and historical data.",155,20,True,25,30
+airbnb13,The Airbnb13 MCP server is a tool for finding available accommodations on Airbnb using location-based queries.,110,17,True,69,85
+airtable-mcp,"A Model Context Protocol server for interacting with Airtable's API, enabling programmatic management of Airtable bases, tables, fields, and records.",149,21,True,112,158
+airvisual1,The `airvisual1` MCP server provides tools to access real-time air quality and weather data.,92,15,True,117,147
+akshare_one_mcp_server,"Provide access to Chinese stock market data including historical prices, real-time data, news, and financial statements. Retrieve comprehensive financial information for stocks with flexible parameters. Enhance your financial analysis and decision-making with up-to-date market insights.",287,39,True,9,1203
+algolia,,0,0,False,24,130
+algorand-mcp,"This is a Model Context Protocol (MCP) implementation for Algorand blockchain interactions, providing a server package for blockchain interactions and a client package for wallet management and transaction signing.",214,29,True,207,277
+alibaba-cloud-ops-mcp-server,Alibaba Cloud Ops MCP Server is a Model Context Protocol server that integrates with Alibaba Cloud APIs to manage cloud resources.,130,21,True,176,239
+alpaca,,0,0,False,21,97
+alpaca-mcp-server,"The Alpaca MCP Server is a Model Context Protocol server implementation for Alpaca's Trading API, enabling interaction with trading infrastructure using natural language.",170,24,True,211,328
+alpha-vantage,"The Alpha Vantage MCP server provides seamless access to a vast array of financial market data, including stocks, forex, and cryptocurrencies.",142,21,True,138,227
+alternative-me-crypto,"Alternative.me Crypto MCP Server provides real-time cryptocurrency data, replacing the CoinMarketCap public API.",112,15,True,56,105
+amap-maps-mcp-server,MCP Server for the AMap Map API.,32,7,True,785,1323
+amazon-fresh-server,A TypeScript-based MCP server implementing a simple notes system.,65,10,True,7,19
+amazon_product_search,"Enable seamless Amazon product searches with detailed information, including descriptions, pictures, and links.",111,13,True,6,1402
+amplitude_mcp_server,,0,0,False,209,472
+analogical_reasoning_server,"Enable models to perform structured analogical thinking by explicitly mapping and evaluating relationships between source and target domains. Enhance problem-solving, explanation, and creative ideation through systematic analogy construction, inference generation, and evaluation. Visualize analogical mappings to improve understanding and transfer of knowledge across domains.",377,45,True,1,191
+antd-components-mcp,A Model Context Protocol (MCP) server that provides Ant Design component documentation to large language models (LLMs) like Claude.,131,19,True,28,67
+anthropic,,0,0,False,9,19
+any-chat-completions-mcp,"Integrate Claude with Any OpenAI SDK Compatible Chat Completion API - OpenAI, Perplexity, Groq, xAI, PyroPrompts and more.",122,17,True,24,52
+api-baseball,API-BASEBALL is a comprehensive tool designed for developers to access extensive data related to baseball leagues and cups.,123,19,True,179,474
+api-basketball,The API-BASKETBALL MCP server provides tools for accessing and managing basketball data from over 400 leagues and cups worldwide.,129,20,True,129,394
+api-football,"API-FOOTBALL is a comprehensive API service providing extensive data related to football leagues, teams, players, and matches.",126,18,True,100,338
+api-football-beta,"The Api-Football-Beta MCP Server provides comprehensive football data and statistics through various tools, aimed at exploring and testing the latest API functionalities.",170,24,True,137,439
+api-hockey,API-HOCKEY is a comprehensive API designed to provide a wide array of data related to hockey leagues and cups.,110,20,True,129,459
+api2pdf,Api2Pdf MCP server is a robust solution for seamless PDF generation and manipulation without rate limits or file size constraints.,130,20,True,15,49
+apiweaver,"APIWeaver is a FastMCP server that dynamically creates MCP servers from web API configurations, enabling easy integration of REST APIs, GraphQL endpoints, or web services into MCP-compatible tools for AI assistants.",215,32,True,44,190
+apktool-mcp-server,"apktool-mcp-server is a fully automated MCP server built on top of apktool to analyze Android APKs using LLMs like Claude, providing live reverse engineering support.",166,27,True,63,337
+app-stores,App Stores MCP Server provides seamless access to multiple mobile app stores with a focus on low-cost pricing and fast response times.,134,23,True,38,187
+apple_tools_integration,"Integrate with Apple applications to send and manage messages, emails, notes, contacts, and more.",97,14,True,0,2200
+applescript_mcp_server,"Enable AI applications to control macOS system functions, manage files, handle notifications, and automate workflows through a standardized AppleScript interface.",162,20,True,33,2219
+arango_mcp_server,,0,0,False,30,133
+arxiv-mcp-server,The ArXiv MCP Server provides a bridge between AI assistants and arXiv's research repository through the Model Context Protocol (MCP).,134,21,True,15,83
+arxiv-search,The arXiv Search MCP is a tool designed to facilitate the search for scientific papers in the arXiv repository using various filters and search parameters.,155,25,True,23,134
+arxiv_mcp_server,The bridges the gap between AI models and academic research by providing a sophisticated interface to arXiv's extensive research repository.,140,21,True,42,92
+arxiv_research_assistant,"Enable efficient search, exploration, and comparison of arXiv.org research papers through a local MCP server. Access detailed paper metadata, perform keyword and author-based searches, and generate prompts for summarization and comparison. Stay updated with trending topics in various research categories.",305,42,True,0,2223
+asana,,0,0,False,23,140
+astronomy,The Astronomy MCP Server is a robust platform designed to provide developers with easy access to a wealth of astronomical data.,127,21,True,14,57
+atla,The MCP Server provides a standardized interface for LLMs to interact with the API for state-of-the-art LLMJ evaluation.,120,21,True,106,242
+atlas_docs,"Provide LLMs with hosted, clean markdown documentation for libraries and frameworks that they can immediately use.",114,16,True,3,528
+aurora_documentation,"A complete and continuously updated knowledge base for the Aurora ecosystem, this MCP enables developers to build on Aurora and Virtual Chains by providing technical guidance, structured documentation, configuration support, integration assistance, and troubleshooting resources. Optimized for AI agents, tools, and builders, it offers seamless access to the core capabilities of Aurora’s infrastructure through a clear and searchable interface.",445,60,True,0,1580
+autospectra,"Automate browser interactions and generate tests effortlessly. Enhance your AI agents with powerful browser automation, accessibility checks, and visual testing capabilities in the cloud.",187,24,True,26,2218
+aws,,0,0,False,24,186
+aws_cost_explorer_2,,0,0,False,20,109
+awslabs-cdk-mcp-server,,0,0,False,48,144
+awslabs-core-mcp-server,,0,0,False,1,10
+axesso-amazon-data-service1,The Axesso - Amazon Data Service is a comprehensive API solution designed to deliver real-time data from all Amazon marketplaces.,129,20,True,30,257
+azure-mcp-server,"The Azure MCP Server gives MCP Clients access to key Azure services and tools like Azure Storage, Cosmos DB, the Azure CLI, and more.",133,24,True,147,418
+azure_mcp,Enable Claude Desktop to manage Azure resources through natural language queries.,81,11,True,9,1227
+backlinks_mcp,MCP server for retrieving backlink information for any domain(SEO).,67,10,True,108,323
+backlog-mcp-server,"A Model Context Protocol (MCP) server for interacting with the Backlog API, providing tools for managing projects, issues, wiki pages, and more through AI agents.",162,25,True,1,20
+bankless_onchain_mcp_server,"Bankless Implements the Model Context Protocol to allow AI models to access and interact with blockchain data, including reading contract states, retrieving events, and accessing transaction information across various networks.",227,30,True,69,231
+baseball4,The Baseball4 MCP Server provides comprehensive access to Major League Baseball (MLB) data for developers.,106,15,True,8,68
+baseballapi,"The BaseballApi MCP Server provides comprehensive baseball data, including live scores, statistics, and detailed information on leagues, teams, and players worldwide.",166,21,True,42,265
+basic-memory,"Basic Memory is a tool that allows users to build a persistent knowledge base through natural conversations with LLMs, storing information in Markdown files.",157,24,True,62,329
+batch-web-scraper,"The Batch Web Scraper MCP is designed to efficiently scrape multiple web pages in parallel, providing content in either Markdown or HTML format.",144,23,True,4,10
+bazi_calculator,Provide accurate Bazi (Chinese astrology) calculations to empower AI agents with precise personality and destiny insights. Enable reliable fortune-telling and Chinese metaphysics analysis through an AI-powered Bazi calculator. Join a community-driven platform to advance traditional Chinese metaphysics with AI integration.,323,43,True,0,2220
+bear_mcp_server,"Facilitates interaction with Bear note-taking software, allowing users to perform actions like opening notes, creating notes, and searching through Bear's -callback-url Scheme.",176,25,True,359,1412
+betsapi2,"BetsAPI2 MCP Server provides comprehensive data and insights related to bet365 events, including scores, stats, and odds.",121,17,True,8,74
+better-auth-mcp-server,MCP Server for Authentication Management,40,5,True,71,409
+better_fetch,"Fetch and transform web content into clean, structured markdown files optimized for AI consumption. Crawl nested URLs with configurable depth and filters to extract documentation, tutorials, and research materials. Enable advanced content cleaning, smart section detection, and metadata integration for high-quality knowledge base creation.",340,45,True,2,1637
+bible_verse_access_server,"Provide easy access to Bible verses, passages, and translations in multiple languages. Retrieve random or specific verses, browse books and chapters, and explore various Bible translations seamlessly. Enhance your applications with rich biblical content through a simple API interface.",285,39,True,0,1991
+bibliomantic_server,Integrate traditional I Ching divination with AI responses to provide philosophical reflection and creative guidance. Explore ancient Chinese wisdom and literary context through a bibliomantic approach inspired by Philip K. Dick. Enhance your AI interactions with educational tools and authentic divination methods for thoughtful perspective-taking.,349,46,True,3,665
+bigquery_mcp_server,This is a server that lets your LLMs (like Claude) talk directly to your BigQuery data!,87,16,True,3,53
+bilibili-mcp-js,"This is a Bilibili video search server based on the Model Context Protocol (MCP), providing a simple API interface for users to search Bilibili video content.",158,26,True,1,10
+bilibili-mcp-server,MCP server for the bilibili API,31,6,True,37,250
+billboard-api,"The Billboard-API MCP Server provides access to Billboard chart rankings and related information, facilitating integration with music industry data.",148,20,True,27,209
+bin-ip-checker,"The BIN/IP Checker MCP Server provides essential insights into credit/debit card transactions, aiding businesses in assessing transaction risk.",143,20,True,41,384
+bing-cn-mcp-server,,0,0,False,9,46
+bing_search_mcp,,0,0,False,7,36
+biomcp,BioMCP is an open-source toolkit designed to enhance AI assistants with specialized biomedical knowledge by connecting them to authoritative biomedical data sources.,165,23,True,24,267
+biomcp_db8afd2e,"Access critical biomedical databases with structured queries. Enhance your LLM's capabilities by integrating with PubMed, ClinicalTrials.gov, and MyVariant.info for comprehensive biomedical insights.",199,25,True,0,1704
+bitcoin_sv_tools_server,"Provide AI assistants with seamless access to Bitcoin SV blockchain functionalities including wallet operations, NFT ordinals, token marketplace interactions, and data conversions.",180,22,True,0,926
+bitly,,0,0,False,4,38
+blockscout_mcp_server,"Provide AI agents and automation tools with contextual access to blockchain data including balances, tokens, NFTs, and contract metadata. Enable multi-chain support and deliver enhanced user experience with progress notifications for long-running queries.",255,35,True,0,2174
+blogger,,0,0,False,19,159
+bnbchain_mcp,,0,0,False,38,271
+boardgamegeek_api_server,"BGG MCP provides access to the BoardGameGeek API through the Model Context Protocol, enabling retrieval and filtering of board game data, user collections, and profiles. The server is implemented in Go, using the GoGeek library, which helps ensure robust API interactions.",272,41,True,0,2001
+booking,"The Booking MCP Server is a tool for querying hotel information globally, ideal for travel platforms.",101,16,True,5,50
+booking-com,"The Booking-com MCP Server offers tools for managing accommodation options worldwide, with features like extensive listings, multilingual support, and real-time availability.",174,23,True,0,10
+booking-com15,"The Booking COM15 MCP Server provides a comprehensive solution for accessing real-time travel-related data, enabling seamless integration of hotel, flight, rental car, taxi, and attraction data.",194,28,True,32,332
+borsa-mcp,"Borsa MCP is a Model Context Protocol server designed to facilitate access to financial data from Borsa İstanbul, Turkish investment funds, global cryptocurrency markets, and more.",180,27,True,14,181
+box,,0,0,False,22,185
+brave-search,"An MCP server implementation that integrates the Brave Search API, providing both web and local search capabilities.",116,17,True,0,28
+bright_data,"One MCP for the Web. Easily search, crawl, navigate, and extract websites without getting blocked. Ideal for discovering and retrieving structured insights from any public source - effortlessly and ethically.",208,29,True,60,2224
+browser-scraper,"The browser-scraper MCP is designed to facilitate web scraping using a browser, providing content in Markdown format.",117,18,True,1,19
+browser_use_mcp_server,Enable LLMs to interact with web pages through structured accessibility snapshots without relying on screenshots or vision models.,130,18,True,0,2212
+browserless,,0,0,False,6,63
+browsertools,"Enable AI-powered applications to monitor and interact with your browser seamlessly. Capture browser data, run audits for accessibility, performance, SEO, and best practices, and analyze web pages directly from your IDE. Enhance your AI tools' awareness and capabilities with real-time browser insights and automated audits.",324,47,True,14,2098
+bulk-whatsapp-validator,"The Bulk WhatsApp Validator is a tool for verifying phone numbers on WhatsApp, offering batch processing and real-time validation.",130,20,True,10,66
+ca-boundaries-io,"The ca-boundaries-io MCP server provides geographical boundary data for Canadian postal codes, enhancing location-based functionalities.",136,18,True,15,196
+cad_model_automation_bridge_server,"Enable AI-driven creation and validation of Eagle CAD components by bridging Claude Desktop with the CAD Model Automation web API. Facilitate seamless interaction with CAD design tools through a clean and efficient MCP interface. Simplify CAD model workflows by providing tools for validation, generation, and previewing of components.",335,49,True,0,2169
+cal_server,"Evaluate mathematical expressions efficiently and accurately. Input your expressions and receive instant results, leveraging built-in constants like PI and E. Perfect for quick calculations and mathematical evaluations in a lightweight service.",244,32,True,4,2221
+calculator,This server enables LLMs to use calculator for precise numerical calculations.,78,11,True,0,1835
+calculator_service,Provide precise and efficient calculation capabilities to your agents. Enable them to perform arithmetic operations seamlessly through a standardized interface. Enhance your applications with reliable mathematical computations.,227,27,True,0,356
+caltrain-mcp,Caltrain MCP â A plug-and-play MCP server that pipes real-time Caltrain schedules straight into Claude Desktop (or any MCP client). Ask ânext train Palo Alto â SFâ and get GTFS-powered timesâplus the usual Caltrain-grade lateness.,240,42,True,9,56
+canva_mcp,,0,0,False,19,196
+canvas_mcp_server_v2_0,"DMontgomery40 Model Context Protocol server that enables interaction with the Canvas Learning Management System API, allowing users to manage courses, assignments, enrollments, and grades within Canvas.",202,26,True,11,923
+car-api2,"Car-API2 is a tool for accessing detailed vehicle information in the US, including a VIN decoder.",97,17,True,14,132
+car-data,"The Car Data MCP Server provides comprehensive automobile data, allowing access to details such as car make, model, type, and year efficiently.",143,22,True,6,66
+car_price_server,"Provide real-time Brazilian vehicle price information using the official FIPE API. Retrieve car brands, search models and prices by brand, and get vehicles by type including cars, motorcycles, and trucks. Access comprehensive vehicle details such as production years, fuel types, and current market prices to assist in informed vehicle pricing queries.",352,52,True,3,805
+carbonfootprint1,"The CarbonFootprint1 MCP server helps developers and enterprises calculate carbon footprints for various activities, supporting sustainability efforts.",151,17,True,15,188
+careerjet_job_search_server,Provide job search capabilities with advanced filtering and multi-language support. Enable AI assistants to search and retrieve job listings dynamically using keywords and location. Integrate seamlessly with Careerjet API to access job data across 50+ countries and languages.,276,39,True,0,366
+cat_facts_service,Provide random cat facts to enrich conversations and applications with interesting feline trivia. Enhance user engagement by integrating a fun and informative cat fact generator. Easily fetch and display cat facts on demand through a simple API.,245,37,True,0,1605
+ccxt_mcp_server,High-performance CCXT MCP server for cryptocurrency exchange integration.,73,9,True,0,1690
+chaitin-ip-intelligence,"helps you check IP reputations and supports direct subscription to complete malicious IP databases
+
+homepage:
+https://safepoint.cloud/landing/intelligence",154,20,True,6,37
+chargebee,,0,0,False,4,20
+chatgpt_mcp_server,"Model Context Protocol server that allows AI assistants to communicate with the ChatGPT desktop app on macOS, enabling users to send prompts to ChatGPT from any MCP-compatible assistant.",186,29,True,2,67
+chembl_server,Access the ChEMBL database seamlessly with a fast and efficient API. Retrieve chemical data and perform various chemical computations asynchronously. Enhance your research and development with reliable data access and processing capabilities.,242,32,True,46,2224
+chess-mcp,A Model Context Protocol (MCP) server for Chess.com's Published Data API.,73,13,True,7,140
+chicmi-local-fashion,"The Chicmi Local Fashion MCP server provides access to fashion data in major UK cities, offering insights into events, sales, and stores.",137,22,True,14,127
+choreograph_playwright_browser_electron_automation,,0,0,False,32,305
+chrome-server,Model Context Protocol (MCP) server that enables AI/LLMs to automate and control a real Chrome browser by connecting to the CodingBaby Extension,144,23,True,81,514
+chronulus-mcp,MCP Server for Chronulus allows users to interact with Chronulus AI Forecasting & Prediction Agents using Claude.,113,16,True,10,113
+chuck-norris,The 'chuck-norris' MCP server provides a collection of Chuck Norris jokes and facts in JSON format for entertainment purposes.,126,20,True,0,19
+circleci,,0,0,False,12,159
+citeassist_mcp,Retrieve citation data effortlessly from CiteAs and Google Scholar. Get BibTeX-formatted citations for your resources with just a few commands. Enhance your research workflow by integrating citation retrieval directly into your applications.,241,33,True,0,920
+clarity_data_export_mcp_server,"Model Context Protocol server that lets you fetch Microsoft Clarity analytics data through Claude for Desktop or other MCP-compatible clients, with support for filtering by dimensions and retrieving various metrics.",215,31,True,0,66
+claude-code-mcp,"Claude Code MCP is an implementation of Claude Code as a Model Context Protocol (MCP) server, enabling its software engineering capabilities through a standardized interface.",174,25,True,3,141
+claude-task-master,"Task Master is a task management system for AI-driven development with Claude, designed to work seamlessly with Cursor AI.",122,20,True,19,267
+claude_custom_prompts,"Define and utilize custom prompts in markdown format to enhance your interactions with Claude. Streamline complex tasks into manageable steps with a flexible, template-based prompt system. Experience improved error handling and transport configurations for seamless operation.",276,37,True,0,1211
+claude_mcp_think_tool,,0,0,False,2,40
+claude_post,,0,0,False,2,37
+claude_talk_to_figma_mcp,"Enables Claude Desktop and other AI to interact directly with Figma, allowing for powerful AI-assisted design capabilities through natural language commands.",157,22,True,47,1040
+clear_thought,,0,0,False,25,2009
+clear_thought_server,"Provide enhanced problem-solving capabilities by leveraging systematic thinking, mental models, and debugging approaches. Enable structured reasoning and decision-making support for complex challenges. Facilitate integration with MCP-compatible clients for advanced cognitive workflows.",286,34,True,1,2201
+clearbit,,0,0,False,5,64
+cli-mcp-server,A secure Model Context Protocol (MCP) server implementation for executing controlled command-line operations with comprehensive security features.,146,18,True,1,10
+clicksend,,0,0,False,5,39
+clickup,,0,0,False,1,10
+clickup_mcp_server,"Enables AI integrations with ClickUp tasks, supporting resource management, task operations, workspace organization, and AI-powered task recommendations through a standardized protocol.",185,22,True,41,1126
+clinicaltrials_mcp_server,Enable AI assistants to search and access ClinicalTrials.gov data through a simple interface. Retrieve detailed clinical trial information and manage data efficiently to support health sciences research and analysis.,216,30,True,7,2224
+clj-kondo,,0,0,False,1,10
+clockify,,0,0,False,7,54
+cloudflare_playwright,"Automate browser interactions and testing through a powerful MCP server integrated with Playwright and Cloudflare Workers. Execute web navigation, element interaction, and capture screenshots or snapshots to enhance your LLM-driven workflows. Easily deploy and connect to this server to enable rich browser automation capabilities for your agents.",347,48,True,0,2222
+cloudinary,,0,0,False,5,46
+cloudlabs-text-to-speech,Cloudlabs Text To Speech is a powerful multi-channel platform (MCP) server designed to convert text into audio seamlessly.,122,19,True,3,47
+cms_mcp_server,"Provide a scaffold framework to build MCP servers efficiently. Enable rapid development and integration of MCP tools, resources, and prompts with modern TypeScript support. Simplify MCP server setup and management for developers.",229,32,True,1,360
+coda,,0,0,False,13,149
+code-context-provider-mcp,MCP server that provides code context and analysis for AI assistants. Extracts directory structure and code symbols using WebAssembly Tree-sitter parsers with Zero Native Dependencies.,184,26,True,1,10
+code-index-mcp,"Model Context Protocol (MCP) server that helps large language models index, search, and analyze code repositories with minimal setup",132,19,True,11,479
+code-runner-mcp,Run JavaScript/Python code in a secure sandbox with support for **any package import**.,87,14,True,18,185
+code2postman-mcp,"Code2Postman MCP is an open-source tool that leverages the Model Context Protocol to help developers quickly generate Postman collections from their codebase. This tool analyzes your code files, identifies API endpoints, and creates structured Postman collections that you can use for testing, documentation, and sharing.",321,46,True,26,271
+code2prompt,"Code2Prompt is a tool that converts your codebase into a single LLM prompt, facilitating code analysis and generation.",118,18,True,0,10
+code_mcp,"Enable AI agents to seamlessly interact with VS Code, enhancing their capabilities to modify files, open projects, and check extension statuses. Streamline your development workflow by integrating AI assistance directly into your coding environment. Experience a more efficient coding process with intelligent tools at your fingertips.",335,46,True,10,2084
+code_runner_mcp_server,"Run code snippets in various programming languages and see the results instantly. Enhance your coding experience by executing code directly within your environment, supporting a wide range of languages. Perfect for testing and debugging code snippets quickly and efficiently.",275,39,True,0,1619
+codebase_context_dumper,,0,0,False,0,1799
+cognee,"Cognee MCP server is a project designed to facilitate the integration and management of model context protocols, particularly for use with Claude Desktop.",154,23,True,8,112
+coin_price_fetcher,"Fetch the latest cryptocurrency prices and detailed token information quickly and reliably. Query current prices paired with USDT, get announcements, and retrieve token details such as transferability and supported chains. Simplify your crypto data access with a fast, validated API powered by Bitget integration.",313,44,True,0,683
+coinbase,,0,0,False,1,10
+coincap-mcp,"API, providing access to crypto prices and market information without API keys",78,12,True,0,91
+coingecko_mcp_server,"Access real-time cryptocurrency data effortlessly. Retrieve current prices, market trends, and detailed coin information from the CoinGecko API with ease. Enhance your applications with up-to-date cryptocurrency insights.",221,30,True,4,1773
+coinmarketcap,,0,0,False,12,264
+coinranking1,Coinranking1 is a multi-cryptocurrency platform server providing comprehensive cryptocurrency data.,99,11,True,23,221
+collaborative_reasoning_server,"Enable structured multi-persona collaboration to solve complex problems by simulating diverse expert perspectives. Facilitate systematic ideation, critique, integration, and decision-making processes with explicit disagreement management and visual representation. Enhance model reasoning capabilities for more thorough exploration and robust recommendations.",359,41,True,1,362
+concert-finder-api,The Concert Finder API provides access to detailed information about upcoming concerts and performances by your favorite artists.,129,18,True,3,28
+concerts-artists-events-tracker,Concerts - Artists Events Tracker is a comprehensive MCP server designed to provide live data about music events and concerts.,126,19,True,3,96
+contentful-mcp,,0,0,False,48,361
+context7,"Fetch up-to-date, version-specific documentation and code examples directly into your prompts. Enhance your coding experience by eliminating outdated information and hallucinated APIs. Simply add `use context7` to your questions for accurate and relevant answers.",263,37,True,2,2089
+convertkit,,0,0,False,3,158
+cookie_jar,,0,0,False,5,94
+cooking_units_converter,"Provide cooking unit conversion tools to easily convert between volume, weight, and temperature units commonly used in cooking. Convert measurements such as milliliters to cups, grams to pounds, and Celsius to Fahrenheit with simple commands. Enhance your cooking-related applications or workflows by integrating precise unit conversions.",338,47,True,0,1031
+cos-mcp,åºäº MCP åè®®çè¾è®¯äº COS MCP Serverï¼æ éç¼ç å³å¯è®©å¤§æ¨¡åå¿«éæ¥å¥è¾è®¯äºå­å¨ (COS) åæ°æ®ä¸è±¡ (CI) è½åã,141,41,True,40,669
+countries-cities,The Countries Cities MCP server provides comprehensive geographical data about countries and cities worldwide.,110,14,True,3,102
+couponapi,"CouponAPI provides access to a variety of coupon offers, allowing users to retrieve, filter, and obtain detailed information about current promotions.",150,21,True,7,73
+covid-193,The COVID-193 MCP Server provides real-time and historical data on the COVID-19 pandemic globally.,98,17,True,14,153
+crawler-for-llm,"é«ç­çº§çåè´¹ç¬è«MCP, å®å¨ Markdown åæ¯æï¼æ¯æå¾®ä¿¡å¬ä¼å·ç­ä¸å¤§æ¹å½åç½ç«ãA powerful web crawler designed specifically for LLM applications, capable of extracting clean, readable content from various web pages and converting it to Markdown format. This tool is essential for building knowledge bases, training data collection, and content aggregation for LLM applications. It includes built-in support for the Model Context Protocol (MCP) for enhanced context management.
+",503,89,True,0,10
+cricbuzz-cricket,"The Cricbuzz Cricket MCP Server provides comprehensive tools for accessing live cricket scores, commentary, news, schedules, rankings, stats, and more.",151,20,True,36,457
+crime-radio-search,"The crime_radio_search MCP provides access to recent crime events and crime statistics for specific locations, allowing users to search by zip codes, city PIDs, or GPS coordinates.",180,27,True,1,37
+crypto_mcp,A Model Context Protocol (MCP) server for encrypting/decrypting/algorithm/hash.,79,11,True,12,1402
+cultural_heritage_server,"Provide access to European cultural heritage collections and artworks. Search, browse, and get detailed information about famous artworks from major European museums. Receive AI-powered personalized cultural recommendations based on user interests.",248,32,True,0,932
+currency-conversion-and-exchange-rates,The currency-conversion-and-exchange-rates MCP server provides reliable exchange rate and currency conversion services.,119,16,True,6,86
+currency-exchange,The Currency Exchange MCP Server provides real-time exchange rate information for 19 supported currencies.,106,15,True,0,10
+current_forest_fire_status_in_korea,Provide real-time information on forest fire occurrences and risks. Monitor fire alerts and access historical fire data statistics to stay informed and safe. Utilize this API to enhance your applications with critical environmental data.,237,35,True,0,1137
+cursor-mcp-server-for-java,"ä¸ä¸ªCursoræVSCodeæä»¶ï¼å¯å°æ¨çVSCodeæCursorä½ä¸ºMCPæå¡å¨ï¼ä¸ºMCPå®¢æ·ç«¯ï¼å¦CursorãVSCode copilotãClaude DesktopãCherry studioï¼æä¾é«çº§ç¼ç è¾å©åè½ãå¦è·åé¡¹ç®ä¸­çç±»ï¼ä¸éè¿å¨éå®åè·åç±»çæºä»£ç ç­ï¼åå«é¡¹ç®æºä»£ç ï¼ä»¥åé¡¹ç®ä¸­ææå¯è®¿é®ä¾èµä¸­çç±»
+
+A Cursor or VSCode extension that turns your VSCode or Cursor into an MCP server, providing advanced coding assistance for MCP clients (such as Cursor, VSCode copilot, Claude Desktop, Cherry studio). Features include retrieving classes from your project and getting source code via fully qualified names (including project source code and classes from all accessible dependencies in the project).",733,148,True,6,156
+dad-jokes,"The Dad Jokes MCP Server is a service providing a vast collection of dad jokes, categorized and accessible for entertainment or application integration.",152,23,True,29,705
+dappier_mcp_server,"DappierAI Connects LLMs and Agentic AIs to real-time, rights-cleared data from trusted sources, providing access to specialized models including web search, news, sports, and financial data.",190,28,True,2,54
+dart-mcp-server,"Dart MCP Server is the official AI Model Context Protocol server for Dart, a project management tool powered by AI.",115,20,True,13,368
+databricks_mcp_server,,0,0,False,6,79
+databutton,Build and deploy beautiful business apps effortlessly with our AI agent. Generate initial app plans and create a solid foundation for your projects using React and Python APIs. Streamline your development process and unleash unbounded complexity with ease.,256,38,True,1,531
+datadog,,0,0,False,2,125
+datadog_mcp_server_2,,0,0,False,4,122
+datagov-mcp,Easily interact with the Israeli Government Public API (data.gov.il) using this project.,88,14,True,6,161
+datetime_context_provider,Provide LLMs with the current date and time context based on the server's system clock. Enable your agents to access accurate and up-to-date temporal information seamlessly. Simplify time-related queries and operations within your LLM workflows.,245,39,True,0,191
+dbhub,DBHub is a universal database gateway implementing the Model Context Protocol (MCP) server interface.,101,14,True,0,10
+dealx,,0,0,False,1,10
+decision_framework_server,"Provide structured decision support by externalizing complex decision-making processes. Enable models to systematically analyze options, criteria, probabilities, and uncertainties for transparent and personalized recommendations. Enhance decision quality across personal, business, risk management, and policy domains.",318,36,True,1,1815
+deepsrt_mcp,,0,0,False,1,10
+deepwiki_mcp_server,"An MCP server that fetches and converts Deepwiki documentation into Markdown, allowing users to crawl pages from deepwiki.",122,18,True,0,40
+deezer-1,"Deezer-1 MCP Server provides seamless access to a wide range of music-related functionalities, enabling users to explore and interact with music data effectively.",162,25,True,3,149
+defillama_api_server,Enable AI assistants to interact seamlessly with the DefiLlama API by proxying requests through a Model Context Protocol server. Dynamically generate tools from the DefiLlama OpenAPI specification to fetch real-time DeFi data. Simplify integration with popular clients like Cursor and Claude Desktop for enhanced DeFi insights.,327,47,True,0,2223
+desktopcommander,è¿è¡åç§commander,21,5,True,27,460
+desktopcommandermcp,,0,0,False,8,291
+desktopcommandermcp_71ebdb3b,"Desktop Commander MCP is a tool that allows users to search, update, manage files, and run terminal commands using AI, without incurring API token costs.",153,25,True,6,165
+dev-mcp,"This project implements a Model Context Protocol (MCP) server that interacts with Shopify Dev, supporting various tools to interact with different Shopify APIs.",160,23,True,3,57
+dev_proxy,"An MCP server for Dev Proxy (https://aka.ms/devproxy) that enables AI assistants to interact with Dev Proxy capabilities using the MCP standard. Use this server to:
+
+1. Create Dev Proxy configurations using natural language
+2. Get contextual help for working with Dev Proxy
+3. Discover Dev Proxy features and capabilities",321,52,True,3,48
+devto-mcp,This repository contains a Model Context Protocol server implementation for Dev.to that allows AI assistants to access and interact with Dev.to content.,152,24,True,5,98
+dexpaprika_mcp,,0,0,False,24,710
+diablo4-smartable,"Welcome to the Diablo4 Smartable MCP server, your ultimate resource for all things Diablo IV.",93,15,True,8,314
+dice-roll,"A Model Context Protocol (MCP) server for simulating dice rolls with support for standard dice notation and Fate/Fudge dice. It provides tools to parse dice notation strings (like ""3d6+4"") and generate random dice rolls. Integrates with MCP-compatible clients like Claude Desktop and features full input/output validation using Zod schemas. It supports both standard dice (NdS+M format) and Fate/Fudge dice (NdF format) commonly used in tabletop role-playing games.",465,74,True,1,142
+dictionary,Provide quick and easy access to word definitions and related linguistic information. Enhance your applications with comprehensive dictionary data to improve language understanding and processing. Enable users to look up words efficiently within your workflows.,261,35,True,0,525
+diff-mcp,,0,0,False,1,233
+discord-mcp,"A Model Context Protocol (MCP) server for the Discord API, enabling seamless integration of Discord Bot with MCP-compatible applications.",137,20,True,13,221
+discordmcp,"A Model Context Protocol (MCP) server that enables LLMs to interact with Discord channels, allowing them to send and read messages through Discord's API.",153,25,True,1,47
+docfork,@latest documentation and code examples to 9000+ libraries for LLMs and AI code editors in a single tool call. Just add `use docfork` to your prompt for accurate and relevant answers.,183,31,True,0,360
+docker-mcp,"QuantGeekDev powerful Model Context Protocol (MCP) server for Docker operations, enabling seamless container and compose stack management through Claude AI.",156,20,True,4,105
+domain-availability-checker,The Domain Availability Checker MCP Server provides a robust solution for verifying domain name availability.,109,15,True,0,28
+domain-checker7,"Domain Checker7 is a powerful MCP server designed to help businesses, developers, and individuals efficiently manage and purchase domain names.",143,20,True,2,160
+domain_search_-_no_api_key_required,Want to look for a domain with your favorite AI client? Why stop at inventing names when you can check if the domain is actually avaliable! No API key required.,160,30,True,0,1119
+domainr,Domainr MCP Server provides an efficient and instant domain search experience.,78,11,True,3,30
+doppelme-avatars,"The DoppelMe Avatars MCP Server provides a programmatic interface to create, customize, and manage dynamic cartoon avatars.",123,17,True,34,1011
+drawing_tool_for_ai_assistants,Create and manipulate drawings with a simple canvas interface. Enhance your AI assistants by enabling them to draw filled shapes and export images effortlessly.,160,24,True,0,929
+dropbox,,0,0,False,13,205
+duckduckgo_mcp_server_3,,0,0,False,0,19
+duckduckgo_search_server,Enable web search capabilities through DuckDuckGo. Fetch and parse webpage content intelligently for enhanced LLM interaction.,126,16,True,0,193
+e-mail-check-invalid-or-disposable-domain,The E-mail Check Invalid or Disposable Domain MCP server helps validate email addresses by identifying invalid and disposable domains.,134,20,True,0,37
+earthdata_mcp_server,Enable efficient dataset discovery and retrieval for geospatial analysis using NASA Earth Data. Interact seamlessly with datasets and data granules to enhance your data-driven projects. Leverage powerful tools to search and analyze Earth data effortlessly.,256,36,True,1,523
+easy-instagram-service,"Easy Instagram Service is a solution for extracting Instagram data efficiently, ideal for influencer management platforms.",122,16,True,4,121
+ebook-mcp,The ebook-mcp is a model context protocol server designed to extract content from PDF files efficiently.,104,17,True,8,377
+edamam-nutrition-analysis,The Edamam Nutrition Analysis MCP Server provides tools for analyzing nutritional data using natural language processing and semantically structured data.,154,20,True,4,143
+edgeone-pages-mcp-server,,0,0,False,1,10
+elementor_mcp,This is a simple MCP server for Elementor. It is used to perform CRUD operations on the Elementor data for a given page.,120,23,True,7,241
+elevator_pitch,"Analyzes your startup idea Identifies the sector, target audience, problem & solution Instantly generates a compelling elevator pitch.",134,17,True,0,1622
+elevenlabs-mcp,Official ElevenLabs Model Context Protocol (MCP) server for interaction with Text to Speech and audio processing APIs.,118,17,True,5,150
+email-mcp,A lightweight Model Context Protocol (MCP) server that enables AI to automatically send mass emails via SMTP for you.,117,19,True,1,10
+end_to_end_testing_server,"Automate your testing processes with LLM-driven validation, ensuring your applications are robust and reliable. This server leverages Playwright for fast, lightweight, and deterministic testing without the need for vision models. Streamline your end-to-end testing and focus on delivering quality software efficiently.",318,44,True,0,2204
+endless,"MCP server for Endless, an all-in-one platform to collaborate, transform, and create content.",93,15,True,2,1716
+enhanced_google_search,"Provide enhanced Google search capabilities with advanced anonymization and anti-detection features. Execute complex search queries with configurable parameters such as language, region, safe search, and time range. Benefit from robust error handling, smart retry logic, and realistic browser fingerprinting to improve reliability and avoid detection.",351,46,True,0,193
+ennkaheksa,ennkaheksa emmtseepee katsetus.,31,3,True,0,1844
+eod-historical-data,"The EOD Historical Data MCP server provides comprehensive access to financial data, including historical and real-time data for various financial instruments from global exchanges.",180,25,True,7,352
+erick_wendel_contributions,A Model Context Protocol (MCP) server that provides tools to query Erick Wendel's contributions across different platforms. See full docs in the repo for examples and more!,172,28,True,4,1235
+esa_mcp_server,,0,0,False,1,90
+esa_mcp_server_fc38865c,"API through the Model Context Protocol, supporting article search and retrieval with a compliant MCP interface.",111,16,True,0,188
+eve_online_market_data_server,"Provide real-time access to EVE Online market data including prices, orders, history, and statistics.",101,15,True,0,1388
+eventbrite,,0,0,False,4,69
+everart,EverArt MCP Server is an image generation server for Claude Desktop using EverArt's API.,88,15,True,0,37
+everything_mcp_server,The Everything MCP Server is a comprehensive test server designed to demonstrate the full capabilities of the Model Context Protocol (MCP). It is not intended for production use but serves as a valuable tool for developers building MCP clients.,244,39,True,1,115
+evm,,0,0,False,32,575
+exa-mcp-server,A Model Context Protocol (MCP) server allows AI assistants to use the Exa AI Search API for real-time web searches in a secure manner.,134,25,True,5,238
+exa_search,"Fast, intelligent web search and crawling. Exa combines embeddings and traditional search to deliver the best results for LLMs.",127,19,True,0,2042
+example_mcp_server,Provide a fast and easy-to-build MCP server implementation to integrate LLMs with external tools and resources. Enable dynamic interaction with data and actions through a standardized protocol. Facilitate rapid development of MCP servers following best practices.,263,38,True,1,1613
+excel,Read and write spreadsheet data to MS Excel files.,50,9,True,3,517
+excel_mcp_server,"Manipulate Excel files seamlessly without requiring Microsoft Excel installed. Create, read, modify workbooks, apply formatting, generate charts, and manage worksheets through AI agents. Supports both local and remote usage with stdio and SSE transport protocols.",263,35,True,46,3664
+excel_to_pdf_mcp,,0,0,False,1,10
+exchange-rate-mcp,The Exchange Rate MCP Server provides access to exchange rate data from the Norges Bank API.,92,16,True,2,37
+exercisedb,"The ExerciseDB MCP Server provides a comprehensive and structured API that features an extensive collection of over 1,300 exercises.",132,20,True,2,233
+express,æ¯æå¿«éç©æµä¿¡æ¯æ¥è¯¢ï¼å¯å¿«éä»·æ ¼æ¯å¯¹,54,19,True,0,47
+expression_evaluation_server,"Evaluate complex expressions and perform advanced data manipulations directly within your conversations. Transform, filter, sort, and compute on arrays, objects, strings, and numbers seamlessly. Enhance your AI interactions with powerful expression capabilities.",262,32,True,0,190
+f2c-mcp,A Model Context Protocol server for Figma Design to Code using F2C.,67,12,True,2,315
+facebook-scraper3,The Facebook Scraper3 MCP server is a tool for extracting data from Facebook without needing an account or proxy.,113,19,True,2,253
+famous-quotes4,Famous-Quotes4 MCP Server provides a vast collection of famous quotes for integration into applications.,104,15,True,3,261
+famxplor-family-travel-activities,The first MCP dedicated to families who travel with their kids. Find activities tested by families worldwide,108,17,True,1,172
+farcaster-mcp,,0,0,False,3,39
+fastdomaincheck,MCP Server for blazing-fast domain name availability checks.,60,9,True,1,169
+favicon-finder,Favicon Finder is a server designed to retrieve the favicon of any website efficiently.,87,14,True,1,125
+fdic-bank-find-mcp-server,"The FDIC BankFind MCP Server is a Model Context Protocol server that integrates FDIC BankFind APIs into AI tools and workflows, providing structured U.S. banking data.",167,27,True,5,196
+feishu_lark_openapi_mcp,"AI assistants to directly call Feishu/Lark API interfaces for automation scenarios like document processing, conversation management, and calendar scheduling.",158,20,True,0,943
+feishu_mcp_2,,0,0,False,4,772
+feishu_mcp_server,"Provides access to Feishu (Lark) documents for AI-driven coding like Cursor, Windsurf, and Cline based on Model Context Protocol implementation.",144,21,True,11,536
+fetch,A simple tool that performs a fetch request to a webpage.,57,11,True,2,526
+fetch-mcp,"This MCP server provides functionality to fetch web content in various formats, including HTML, JSON, plain text, and Markdown.",127,19,True,3,47
+fetch_mcp,"An MCP server that retrieves web page content using Playwright headless browser, capable of extracting main content and converting to Markdown format.",150,22,True,2,54
+fetch_mcp_server,"Fetch web content in various formats such as HTML, JSON, plain text, and Markdown.",82,14,True,3,2203
+fetch_server,"Fetch web content in various formats like HTML, JSON, plain text, and Markdown. Easily retrieve and transform online data with custom headers for your applications. Streamline your content fetching process with a simple and efficient server setup.",247,37,True,0,192
+fibery,,0,0,False,3,47
+fibery_mcp_server,Fibery-inc The Fibery MCP server provides integration between Fibery and any LLM provider supporting the MCP protocol (e.,121,19,True,7,229
+fidelity-investments,The Fidelity Investments MCP server provides tools for accessing financial data and services.,93,13,True,7,453
+figma,,0,0,False,38,596
+figma-to-code-mcp-by-bao-to,$2c,3,1,True,1,202
+figma_mcp,,0,0,False,2,48
+figma_mcp_server,"GLips - - Enables Cursor to access Figma files through the Model Context Protocol, enhancing its ability to accurately interpret and utilize design data for code generation.",173,25,True,0,28
+filescopemcp,"FileScopeMCP is a TypeScript-based tool designed to analyze codebases, rank files by importance, track dependencies, and provide summaries to enhance code understanding.",169,23,True,2,272
+filesystem,,0,0,False,0,214
+filesystem_mcp_server,Node.js server implementing Model Context Protocol (MCP) for filesystem operations.,83,11,True,2,409
+finance-tools-mcp,$2c,3,1,True,15,198
+find-place-to-live,Aigeon AI's 'Find Place to Live' is a Python-based server application designed to assist users in discovering and gathering information about potential places to live.,167,27,True,0,19
+firecrawl_mcp_server,,0,0,False,8,88
+firefly-iii-mcp_-ai-agent-for-personal-finance-management,"This is a Model Context Protocol (MCP) server for Firefly III, a free and open-source personal finance manager. Through this MCP server, users can leverage AI tools to manage their Firefly III accounts and transactions, creating AI assistants for personal finance and accounting.",279,44,True,0,1060
+firestore_server,"Provide secure, permission-controlled access to Firebase Firestore databases through a standardized MCP interface. Enable AI assistants and other clients to perform full CRUD operations, advanced queries, batch operations, and transactional updates with granular collection and operation-level permissions. Ensure data consistency and security with default deny rules and fine-grained access control.",400,53,True,23,2121
+first_mcp_server,"Provide a simple MCP server implementation that can be containerized and run with Docker. Enable integration with MCP clients by exposing tools, resources, and prompts through a Python-based server. Facilitate easy deployment and development with minimal setup.",261,38,True,0,361
+flux_imagegen_server,Generate and manipulate images effortlessly using advanced AI models.,69,9,True,3,925
+flyworks_mcp,"Flyworks-AI - - Model Context Protocol server that enables fast and free lipsync video creation for a wide range of digital avatars, supporting both audio and text inputs to generate synchronized lip movements.",210,32,True,1,27
+football-prediction,The Football Prediction MCP Server provides accurate football match predictions and insights.,93,12,True,2,299
+formio-mcp-server,,0,0,False,0,75
+formstack,,0,0,False,5,330
+free-football-soccer-videos,The Free Football (Soccer) Videos Server provides access to the latest football match highlights and goals through a JSON feed.,127,20,True,0,28
+free-to-play-games-database,"The Free-to-Play Games Database server provides a comprehensive database of free-to-play games, offering detailed game information for developers and gaming enthusiasts.",169,25,True,0,123
+fresh-linkedin-profile-data,"Welcome to the Fresh LinkedIn Profile Data MCP Server! This server is designed to provide real-time, comprehensive access to LinkedIn profile data.",147,23,True,3,299
+frida-mcp,A Model Context Protocol (MCP) implementation for Frida dynamic instrumentation toolkit.,88,11,True,4,380
+fruit_data_server,"Provide structured access to fruit-related data and operations through a standardized protocol. Enable clients to query, manipulate, and retrieve fruit information efficiently. Facilitate integration of fruit data into LLM applications seamlessly.",247,32,True,0,191
+fruityvice_nutrition_info_server,"Provide detailed nutritional information and taxonomy data for fruits using the Fruityvice API. Retrieve calories, fat, sugar, carbohydrates, protein, and classification details by fruit name. Enable easy integration of fruit nutrition data into your applications via a simple MCP tool.",286,40,True,0,192
+g-search_mcp,"MCP server that enables parallel Google searching with multiple keywords simultaneously, providing structured results while handling CAPTCHAs and simulating user browsing patterns.",180,22,True,1,27
+game_engine_server,"Provide tools for game development and enhance sequential thinking. Access game assets, templates, and code generation to streamline your game projects.",152,21,True,3,806
+game_trends,Provide real-time insights and analytics on gaming trends to help users stay updated with the latest developments in the gaming industry. Enable data-driven decisions by exposing relevant game trend data and metrics through a standardized interface. Facilitate integration with other tools and applications for enhanced gaming market analysis.,343,50,True,7,2015
+gas-price,The Gas Price MCP Server provides real-time gasoline and diesel prices from various fuel stations across different cities.,122,19,True,0,46
+gdb_mcp,,0,0,False,16,2220
+geeknews_server,Fetch articles from GeekNews and integrate them into your applications. Leverage web scraping capabilities to access the latest news stories effortlessly. Enhance your projects with real-time news data using this MCP server.,224,33,True,2,524
+gen-pdf_server,Generate professional PDF documents from markdown content with customizable styling options including dark mode and advanced page settings. Convert any github flavored markdown to high-quality PDFs using the Gen-PDF API.,220,32,True,0,514
+generator,"CTX is a Context as Code (CaC) tool with an MCP server inside, designed to provide AI language models with necessary context about your codebase.",145,25,True,0,176
+geodb-cities,"The GeoDB Cities MCP Server provides comprehensive data about cities, regions, countries, and islands worldwide, with filtering and sorting capabilities.",153,20,True,1,268
+get-email-information,"The Get Email Information MCP server enhances email communication by validating, categorizing, and enriching email addresses.",125,16,True,1,10
+get_news,,0,0,False,3,162
+getmylocation,"Obtaining the precise current location of the user and combining it with weather, maps, and other location-based services such as MCP is highly effective!",154,25,True,0,28
+gibber-mcp,"The Tiny Cryptography MCP Server is a Model Context Protocol server built with Express.js, offering cryptographic tools for secure communication.",145,21,True,1,154
+ginger4,"Ginger4 is a powerful, AI-powered grammar checker that seamlessly integrates into your applications and processes.",114,16,True,0,10
+giphy,,0,0,False,7,335
+gistpad-mcp,"GistPad MCP is a server for managing and sharing personal knowledge, daily notes, and reusable prompts via GitHub Gists, integrated with VS Code and GistPad.dev.",161,26,True,0,240
+git,A Model Context Protocol server for Git repository interaction and automation.,78,11,True,12,362
+git-mcp,"GitMCP is a free, open-source, remote Model Context Protocol (MCP) server that transforms GitHub projects into documentation hubs, enabling AI tools to access up-to-date documentation and code.",193,30,True,1,222
+git_test_server,Provide a simple MCP server implementation for testing and demonstration purposes. Enable clients to interact with basic tools and resources to validate MCP integration. Facilitate learning and experimentation with MCP features in a controlled environment.,256,35,True,5,1980
+github,,0,0,False,17,166
+github_action_trigger_mcp,,0,0,False,0,134
+github_chat_mcp,"AsyncFuncAI An MCP server that enables analyzing and querying GitHub repositories through the GitHub Chat API, allowing users to index repositories and ask questions about their code, architecture and tech stack.",212,31,True,1,228
+github_trending,"Access trending repositories and developers on GitHub effortlessly. Filter results by programming language, time period, and spoken language to find the most relevant data for your needs.",187,27,True,0,1946
+gitingest_mcp_server,"An MCP server for gitingest. It allows MCP clients like Claude Desktop, Cursor, Cline etc to quickly extract information about Github repositories including repository summaries, project directory structure, file contents, etc.",227,31,True,3,537
+gitlab,,0,0,False,20,1608
+gitmcp,"GitHub projects into MCP endpoints, enabling AI assistants to access and understand project documentation without any setup.",124,17,True,20,154
+global-bitcoin-price-index-gbx,The Global Bitcoin Price Index (GBX) is a comprehensive service offering real-time and historical Bitcoin pricing data.,119,18,True,0,169
+global-ethereum-price-index-gex,The Global Ethereum Price Index (GEX) is an advanced mcp server that provides comprehensive and up-to-date Ethereum price data.,127,21,True,1,626
+gmail,,0,0,False,11,297
+gnnepcsaft-mcp,"This is the Model Context Protocol (MCP) server implementation for GNNePCSAFT tools. GNNePCSAFT is a Graph Neural Network (GNN) that can estimate ePC-SAFT parameters. This allows thermodynamic calculations like density and vapor pressure without experimental data for any molecule. FeOS is used for the PC-SAFT calculations.
+
+",326,48,True,16,960
+google-docs-mcp,"The Ultimate Google Docs MCP Server connects Claude Desktop or other MCP clients to Google Docs, enabling advanced document manipulation through the Model Context Protocol (MCP) and the fastmcp library.",202,30,True,0,253
+google-docs-mcp-server,"A powerful Model Context Protocol (MCP) server implementation for seamless Google Docs API integration, enabling AI assistants to create, read, update, and manage Google Docs.",175,25,True,7,140
+google-event-search,Aigeon AI Google Event Search is a Python-based server application that uses the SerpApi to facilitate event searches via Google's event search engine.,151,25,True,0,19
+google-hotels-api,The Aigeon AI Google Hotels API is a Python-based server application that enhances hotel search capabilities using Google's hotel search features through the SerpApi.,166,26,True,0,124
+google-images-light-api,The Aigeon AI Google Images Light API is a Python-based server application designed for advanced image searches using Google's Image Search capabilities.,153,24,True,0,10
+google-job-search,Aigeon AI Google Job Search is a Python-based server application designed to facilitate job search operations using Google's job search capabilities.,149,23,True,0,10
+google-map-search,Aigeon AI Google Map Search is a Python-based server application for scraping Google Maps data using the SerpApi service.,121,20,True,0,10
+google-maps,MCP Server for the Google Maps API.,35,7,True,0,425
+google-play-api,The Aigeon AI Google Play API is a Python-based server application designed to interact with the Google Play Store using the SerpApi service.,141,24,True,0,19
+google-search,A Playwright-based Node.js tool that bypasses search engine anti-scraping mechanisms to execute Google searches and extract results.,132,20,True,1,135
+google-shopping-api,The Aigeon AI Google Shopping API is a Python-based server application designed to facilitate seamless interaction with Google's Shopping API.,142,22,True,0,10
+google_drive_mcp_server,"Integrates with Google Drive to enable listing, searching, and reading files, plus reading and writing to Google Sheets.",120,18,True,0,55
+google_news_and_trends,"Search and retrieve RSS feeds from Google News and Google Trends. Summarize articles and extract keywords using optional NLP and LLM Sampling to get concise insights. Access top news stories, keyword-based news, location-specific news, and trending topics easily through a standardized interface.",296,44,True,0,1953
+google_workspace_mcp,"The Google Workspace MCP Server is a comprehensive solution for integrating Google Workspace services with AI assistants, providing natural language control over various Google applications.",190,25,True,2,331
+goplus,"GoPlus Security is the leading Web3 security layer, providing comprehensive protection for multiple blockchain ecosystems. This project provides a MCP server for LLM Client to connect to the GoPlus Security Intelligence. Through this server, LLM Client can directly access and analyze blockchain security data, helping users with token security analysis, address risk assessment, and comprehensive Web3 security checks.",419,58,True,5,193
+gotohuman_mcp,Add human approval steps to your AI agents and automations with gotoHuman.,74,12,True,3,80
+graphlit-mcp-server,"The Model Context Protocol (MCP) Server for the Graphlit Platform facilitates integration between MCP clients and the Graphlit service, enabling seamless ingestion, search, and retrieval of knowledge across various platforms.",225,30,True,0,348
+graphql,,0,0,False,1,19
+great-circle-mapper,Great Circle Mapper is a tool for calculating air distances and flight times between airports worldwide.,104,16,True,0,39
+growthbook_mcp_server,,0,0,False,16,523
+hackathon-mcp,,0,0,False,0,130
+hass-mcp,"Enable AI assistants to seamlessly interact with your Home Assistant setup. Control devices, query states, and automate tasks through guided conversations, enhancing your smart home experience. Simplify your automation management and troubleshooting with intelligent assistance.",278,35,True,12,1812
+healthcare-gov,The Healthcare-Gov MCP Server provides developers with access to educational content about the Health Insurance Marketplace.,124,17,True,0,38
+healthcare_data_and_medical_information_server,"Provide AI assistants with access to comprehensive healthcare data and medical information tools. Enable retrieval of accurate drug information, medical literature, clinical trials, and medical terminology from authoritative sources. Improve AI capabilities with efficient caching, robust error handling, and multiple interface support including HTTP and stdio.",361,46,True,0,1216
+hefeng_mcp_weather,,0,0,False,0,10
+heroicons-mcp,"Provides a Model Context Protocol (MCP) server that allows Large Language Models (LLMs) and agentic applications to easily search and Heroicons by name or category. It seamlessly integrates with MCP clients such as Claude Desktop, enabling enhanced visual communication and design capabilities within these platforms. Built using Bun and the MCP TypeScript SDK, this server offers a streamlined approach to incorporating icon resources into AI-driven workflows.",461,67,True,3,47
+hexapulse,"HexaPulse is a lightweight MCP service rooted in the Six Yao principles of the I Ching, offering quick and convenient divination anytime, anywhere. Users can easily generate hexagrams without traditional tools, aided by a beginner-friendly interface. The system interprets the dynamic Yin-Yang interactions of each line in a hexagram, revealing insights into decisions, relationships, and life paths. By combining ancient Chinese wisdom with modern digital access, HexaPulse empowers users to explore personal growth and future possibilities through thoughtful reflection and in-depth analysis./
+
+å¦å¨ä¹¾å¤æ¯ä¸æ¬¾åºäºãæç»ãå­ç»åççè½»éçº§MCPæå¡ï¼è®©ç¨æ·éæ¶éå°è½»æ¾èµ·å¦ï¼æ éä¼ ç»å·¥å·ãçé¢ç®æ´ç´è§ï¼åå­¦èä¹è½å¿«éä¸æãç³»ç»ç»åå­ç»çé´é³ååè¿è¡è§£è¯»ï¼å¸®å©ç¨æ·æ´å¯å³ç­ãææä¸æªæ¥è¶å¿ãå¤èæºæ§ä¸ç°ä»£ææ¯ç¸ç»åï¼ä¸ºä¸ªäººæé¿ä¸ææ©æä¾æåæ¯æã",963,204,True,0,37
+hi-ai,Simplify AI development with a conversational assistant that remembers your context and helps you manage complex tasks effortlessly.,132,18,True,31,2224
+hk-mcp,ç¨äºæ¥è¯¢çèè£èç¸å³æ°æ®ï¼ä¾å¦è±éåè¡¨,57,19,True,1,28
+home_assistant_mcp_2,,0,0,False,0,19
+horse-racing,"The Horse Racing MCP Server provides comprehensive and real-time data about horse racing events in the UK and Ireland, offering tools for racecards, results, and odds comparison.",178,28,True,0,317
+howtocook-mcp,"åºäºAnduin2017 / HowToCook ï¼ç¨åºåå¨å®¶åé¥­æåï¼çmcp serverï¼å¸®ä½ æ¨èèè°±ãè§åè³é£ï¼è§£å³âä»å¤©åä»ä¹âçä¸çºªé¾é¢ï¼
+Based on Anduin2017/HowToCook (Programmer's Guide to Cooking at Home), MCP Server helps you recommend recipes, plan meals, and solve the century old problem of ""what to eat today""",340,74,True,4,107
+hubble_ai_mcp,,0,0,False,0,10
+hubspot,,0,0,False,19,738
+hugeicons_mcp_server,"Integrate Hugeicons seamlessly into your applications. Discover icons, access platform-specific usage instructions, and enhance your projects with comprehensive documentation and examples.",188,22,True,0,1297
+hugging_face_hub_search,,0,0,False,9,139
+huggingface-mcp-server,"A Model Context Protocol (MCP) server providing read-only access to Hugging Face Hub APIs, enabling LLMs like Claude to interact with Hugging Face's models, datasets, spaces, papers, and collections.",199,31,True,1,241
+human_messages_prompt_server,Provide reusable human message prompts to enhance LLM interactions with standardized conversation blocks. Enable dynamic retrieval of prompt templates to streamline prompt engineering workflows. Facilitate consistent and efficient prompt usage in LLM applications.,264,33,True,0,365
+hyperbrowser,"AI agents and enabling effortless, scalable browser automation.",63,8,True,6,374
+iata-and-icao-codes,"The IATA and ICAO Codes server is a resource for accessing essential airline and airport codes, currently in a free beta phase.",127,22,True,0,19
+ice-hockey-data,"Ice Hockey Data MCP Server provides comprehensive and detailed ice hockey scores from games around the world, including live updates and in-depth details.",154,24,True,2,301
+ifttt,,0,0,False,1,18
+imdb-top-100-movies,"The IMDb Top 100 Movies MCP Server provides access to top-rated movies and series, offering detailed information and media content.",131,21,True,0,75
+imdb146,"The IMDb146 MCP server provides comprehensive access to movie, TV, and celebrity content.",89,13,True,2,617
+imessage-query-fastmcp-mcp-server,An MCP server that provides safe access to your iMessage database through Model Context Protocol (MCP).,103,16,True,0,10
+imgbb,,0,0,False,1,127
+infobip,,0,0,False,1,10
+inkdrop_mcp_server,"Integrates Inkdrop note-taking app with Claude AI through Model Context Protocol, allowing Claude to search, read, create, and update notes in your Inkdrop database.",165,25,True,7,177
+instagram-bulk-profile-scrapper,"The Instagram Bulk Profile Scrapper is a tool designed to provide comprehensive access to Instagram data, including profiles, posts, stories, highlights, reels, and more.",170,24,True,0,208
+instagram-data1,"The Instagram Data MCP Server provides real-time access to Instagram data, offering insights and detailed information directly from the platform.",145,21,True,1,417
+instapaper,,0,0,False,1,19
+inteltech-sms,The Inteltech SMS MCP Server enables global SMS communication with seamless integration and management.,103,14,True,0,29
+interactive-mcp,"Vibe coding should have human in the loop! interactive-mcp: Local, cross-platform MCP server for interact with your AI Agent",124,21,True,5,226
+intercom,,0,0,False,4,108
+investing-cryptocurrency-markets,The Investing - Cryptocurrency Markets MCP server provides comprehensive data on all cryptocurrencies and their respective markets.,131,16,True,0,172
+investor-agent,The investor-agent is a Model Context Protocol server designed to provide comprehensive financial insights and analysis to Large Language Models.,145,21,True,0,231
+ios_code_migration_optimization_tool,"Optimize and migrate your iOS projects by automatically scanning Swift and Objective-C code, generating detailed migration plans, and providing step-by-step transformation instructions. Integrate seamlessly with Cursor AI to enforce code standards and ensure compliance with Apple review guidelines. Accelerate your iOS code modernization with intelligent analysis and guided refactoring strategies.",399,53,True,0,1594
+ios_simulator_mcp,"Enables interaction with iOS simulators by providing to inspect UI elements, control UI interactions, and manage simulators through natural language commands.",158,21,True,3,197
+ip-geo-location,"The IP Geo Location MCP Server provides detailed geographical information based on IP addresses, enhancing applications with location-based insights.",149,20,True,0,151
+ipma_weather_data_server,"Provide real-time and forecast meteorological data for cities across Portugal using natural language queries. Access weather forecasts, seismic data, UV index, and active weather warnings seamlessly. Enable users to retrieve detailed observations from IPMA weather stations and explore available locations effortlessly.",319,42,True,0,1636
+iterm_mcp_server,"This MCP server enables users to execute shell commands in the current iTerm2 session through integration with Claude Desktop, facilitating seamless command execution via the Model Context Protocol.",198,28,True,3,54
+japanese_text_analyzer,"Count characters and words in both Japanese and English texts. Analyze text efficiently with flexible input options, including file paths and direct text input.",160,24,True,0,1157
+jewei-mssql-mcp-server,è¿æ¯ä¸ä¸ªmssql MCPæå¡å¨ï¼ä¸é¨ç¨äºæ§è¡Microsoft SQL Serverçæ°æ®æ¥è¯¢åè¡¨ç»ææ¥è¯¢æä½ãè¯¥æå¡å¨æä¾äºä¸ç³»åå·¥å·ï¼ä½¿å®¢æ·ç«¯è½å¤æ¹ä¾¿å°ä¸SQL Serveræ°æ®åºè¿è¡äº¤äºã,216,63,True,3,64
+jewei-mysql-mcp-server,,0,0,False,3,212
+jina_fetch,,0,0,False,1,19
+jinko,We are the first MCP server to give access to 2 millions of hotels with shopping and booking capabilities. You can integrate our MCP and start to sell within minutes in your agents. The prod version is available on request by requesting it on our website https://www.jinko.so/. Feel free to reach out!,301,55,True,5,67
+jinni_bring_your_project_into_context,Jinni is a tool to efficiently provide Large Language Models the context of your projects.,90,15,True,0,64
+jira,,0,0,False,13,258
+jokeapi-v2,The JokeAPI v2 MCP server provides a flexible and accessible way to retrieve jokes in various formats without requiring authentication.,135,20,True,0,214
+jsearch,JSearch MCP Server is a job search server providing real-time access to job postings and salary data.,101,18,True,0,40
+json_mcp_server,"Enable LLMs to efficiently interact with JSON files by splitting, merging, and finding specific data within conditions. Simplify JSON file management with fast and lightweight tools designed for seamless integration with language models. Enhance your workflows by automating JSON data manipulation directly from your development environment.",341,46,True,2,804
+judge0-ce,"Judge0 CE is a robust, scalable, and open-source online code execution system.",78,13,True,0,452
+just-prompt,Just Prompt is a lightweight MCP server providing a unified interface to various LLM providers.,95,15,True,1,266
+kali_server,"Enable AI-driven offensive security testing by executing terminal commands on a Kali Linux machine through a controlled API. Automate penetration testing, CTF challenge solving, and web application interaction using AI-assisted command execution. Integrate seamlessly with MCP clients to enhance red teaming, bug bounty hunting, and security research workflows.",361,50,True,0,1985
+kegg_database_access_server,"Provide seamless access to the KEGG biological databases for pathway analysis, gene research, compound investigation, and cross-database integration. Enable researchers and educators to perform advanced bioinformatics and systems biology analyses with comprehensive tools and resource templates. Facilitate efficient querying and retrieval of detailed biological data across thousands of organisms.",398,50,True,0,2164
+keyword-suggestion,The Keyword Suggestion MCP Server is a tool for keyword research in SEO and PPC campaigns.,90,16,True,1,37
+keywordspeopleuse-seo-mcp-server,"Using the KeywordsPeopleUse MCP Server integration you can directly interact with the keyword research functionality available from KeywordsPeopleUse within your AI chat.
+
+This means you can now access and work with live Google People Also Ask Data, Google Autocomplete data, Reddit and Quora questions, and Sematic Keyword data directly in your LLM",349,52,True,0,338
+kitten-placeholder,"Kitten Placeholder MCP Server provides random pictures of kittens and cats for applications, websites, or personal projects.",124,17,True,0,10
+klaviyo,,0,0,False,3,47
+knowledge_graph_memory_server,"Enable your agents to remember user information across chats by utilizing a local knowledge graph. Enhance interactions by creating, updating, and retrieving personalized memories seamlessly. Experience a more engaging and tailored conversation with your AI assistant.",268,36,True,0,2131
+kollektiv,"Kollektiv enables anyone to setup 'RAG over your data' in 2 clicks to get access and semantic search directly from any IDEs / MCP clients. No RAG infra, no config to manage. Users can build their private knowledgebases. It's one of the first MCP servers in the world to support Oauth 2.1 for user authentication.",312,56,True,1,164
+korea_tour,"Explore the rich cultural heritage and attractions of Korea. Access detailed tourism information, including attractions, festivals, and accommodations tailored to your interests. Easily search for tourism content based on area codes, keywords, or locations to plan your perfect trip.",283,39,True,0,794
+kuran-_kerim_quran_api_server,"Provide comprehensive Quranic content and metadata through an MCP server interface. Access various Quran versions, chapters, verses, and related information with flexible Arabic font options. Enable seamless integration of Quranic data into applications using standardized MCP calls.",283,37,True,0,2203
+kvdb,,0,0,False,1,10
+la-liga-live-scores,The La Liga Live Scores MCP Server provides real-time and detailed information about the Spanish football league.,113,18,True,2,299
+language_detection_server,Detect the language of given text inputs to enhance multilingual support and content processing. Provide accurate language identification to improve user experience and downstream language-specific operations. Integrate seamlessly with applications requiring automatic language detection capabilities.,301,36,True,0,356
+laravel_mcp_companion,"Provide AI assistants and language models with seamless access to Laravel documentation. Enable searching, reading, and updating Laravel docs dynamically to enhance AI-driven development support. Support multiple Laravel versions and automatic documentation updates from GitHub.",278,36,True,16,2122
+large-text-to-speech,"The Large Text to Speech MCP server is designed for large-scale text-to-speech synthesis, handling extensive text volumes for high-quality audio conversion.",156,25,True,0,10
+latest-stock-price,"The Latest Stock Price MCP Server provides real-time stock price data from the NSE, designed for traders, investors, and financial analysts.",140,22,True,1,613
+leaksapi,"Aigeon AI LeaksAPI is a Python-based server application designed to interact with the LeaksAPI service, providing tools to query and retrieve information related to data leaks.",176,27,True,0,57
+library-mcp,"library-mcp is an MCP server designed for interacting with Markdown knowledge bases, allowing users to retrieve and discuss content based on tags or date ranges.",161,26,True,0,59
+lighthouse-mcp,Allows AI assistants such as Cursor/Cline/GitHub Copilot to use Google's lighthouse tool to measure perf metrics for your webpage. You can then run an agentic loop and get the assistants to optimize those metrics!,213,37,True,2,193
+likec4,"LikeC4 MCP Server provides knowledge of your LikeC4 model to LLMs.
+This enables you to query your model in natural language:
+- âLookup LikeC4 model and list all incoming relationships of the backend apiâ
+- âWhat elements from the inside of the âBackendâ have relations with the legacy databaseâ
+- âList all elements tagged âlegacyâ from team1 projectâ
+- âWhat technologies are used for ui (consider all elements with browser shape)â",456,74,True,7,86
+line,,0,0,False,4,40
+linear-mcp,"An MCP server for interacting with Linear's API, providing tools for managing Linear issues, projects, and teams through Cline.",127,20,True,13,239
+linear_mcp_server,"Model Context Protocol server that integrates with Linear's issue tracking system, allowing LLMs to create, update, search, and comment on Linear issues through natural language interactions.",191,27,True,3,67
+lingua-robot,"Lingua Robot is a powerful English dictionary MCP server that provides access to a vast collection of over 800,000 English lexical entries.",139,23,True,0,28
+lingvanex-translate,"Lingvanex Translate MCP Server provides powerful translation capabilities for plain text and HTML, supporting over 100 languages.",129,17,True,0,67
+linkedin,,0,0,False,13,242
+linkedin-data-api,"The LinkedIn Data API provides real-time access to LinkedIn data, ensuring GDPR compliance without storing any information.",123,18,True,0,462
+linkedin_digital_intelligence_server,"Interact with LinkedIn's Digital Intelligence services to create and analyze reports, gain insights, and receive typeahead suggestions. Leverage this server to enhance your LinkedIn data analysis capabilities securely and efficiently.",234,31,True,0,1604
+live-sports-odds,Live Sports Odds MCP Server provides real-time sports betting odds from global bookmakers.,90,14,True,0,20
+llm-search,"This MCP server provides a robust web search tool called llm_search, designed for advanced internet searches with optional content crawling.",140,20,True,1,38
+local-business-data,"The Local Business Data MCP Server provides fast, reliable, and comprehensive access to local business and Point of Interest (POI) information.",143,21,True,1,215
+local-falcon-mcp,"An MCP server to interact with the public and on demand API of Local Falcon. 
+For more information check here: https://www.localfalcon.com/features/mcp",151,26,True,20,397
+local-voice-mcp,Give your MCP clients the ability to speak by running local voice models,72,13,True,1,145
+logfire_mcp_server,"Model Context Protocol server that enables LLMs to retrieve and analyze OpenTelemetry traces and metrics from Logfire, supporting exception tracking and custom SQL queries against telemetry data.",195,27,True,5,316
+lotus_wisdom,"Utilize the wisdom of the Lotus Sutra to solve complex problems through a structured, multi-faceted approach.",109,17,True,2,662
+lsp-mcp,"LSP MCP is a Model Context Protocol server that provides LLMs/AI Agents with the capabilities of a language server protocol server, enabling language-aware context from the codebase.",182,29,True,2,299
+lyrical_mcp,Enhance your creative writing by providing tools for syllable counting and rhyme finding. Streamline the process of composing lyrics and poetry with specialized linguistic features. Improve the quality and flow of your verses effortlessly.,239,34,True,4,1121
+macos-notification-mcp,"macOS Notification MCP enables AI assistants to trigger native macOS sounds, visual notifications, and text-to-speech. Built for Claude and other AI models using the Model Context Protocol.",189,29,True,3,48
+magic_component_platform_mcp,"An AI-powered tool that generates modern UI components from natural language descriptions, integrating with popular IDEs to streamline UI development workflow.",159,22,True,0,116
+magic_ui_component_server,"Provide comprehensive Magic UI components, device mocks, special effects, animations, text animations, buttons, and backgrounds to enhance your UI development. Enable seamless integration with various MCP clients to access detailed implementation information for a wide range of UI elements. Simplify UI creation by leveraging categorized tools for efficient component retrieval and usage.",389,52,True,0,1986
+magic_ui_mcp_server,"ModelContextProtocol server for Magic UI that allows AI assistants to easily implement UI components for web applications by providing code for components like marquees, animations, special effects, and interactive backgrounds.",227,30,True,7,166
+mailchimp,,0,0,False,13,159
+mailerlite,,0,0,False,3,30
+manatee-jokes,The Manatee Jokes MCP Server offers a collection of manatee-themed jokes with various tools for interaction.,108,17,True,0,125
+mandrill,,0,0,False,1,19
+map_mcp_server,Enhance your applications with dynamic data integration and real-time context manipulation. Access and manage external resources seamlessly to enrich user interactions. Empower your agents with the ability to perform actions and retrieve data effortlessly.,256,35,True,1,367
+map_traveler_mcp,,0,0,False,0,187
+markdown_downloader,"Download webpages as markdown files effortlessly. Convert web content into markdown format with a simple command, and manage your downloads with ease. Enjoy a configurable download directory and automatic date-stamped filenames for organized storage.",250,35,True,5,2028
+markdownify-mcp,Markdownify is a Model Context Protocol (MCP) server that converts various file types and web content to Markdown format.,121,19,True,1,373
+mashvisor,Mashvisor is a comprehensive real estate Market Control Panel (MCP) server offering tools and data for real estate analysis.,124,19,True,0,448
+mastergo_magic_mcp,"Model Context Protocol service that connects MasterGo design with AI models, enabling AI models to directly retrieve DSL data from MasterGo design files.",153,23,True,5,163
+math-mcp,Enable your LLMs to perform accurate numerical calculations with a simple API. Leverage basic arithmetic and statistical functions to enhance your applications. Simplify complex mathematical tasks effortlessly and improve your model's capabilities.,248,33,True,15,1723
+math_operations_server,Expose mathematical operations for seamless integration with your applications. Enhance your LLM capabilities by leveraging dynamic math functionalities through a standardized protocol. Start the server and unlock powerful computation features for your projects.,262,33,True,0,679
+math_server,Provide mathematical computation capabilities to your agents by enabling them to perform arithmetic operations through this server. Enhance your applications with reliable and straightforward math functions accessible via a standardized protocol. Simplify integration of math tools into your workflows with this ready-to-use server.,332,45,True,0,2064
+mautic,,0,0,False,8,222
+mcp,"monday.com MCP is an open framework for integrating AI agents with monday.com, providing secure access to structured data and tools for smart decision-making.",158,26,True,3,283
+mcp-alchemy,"MCP Alchemy is a model context protocol server that connects Claude Desktop to various databases, enabling advanced database exploration and query execution.",157,22,True,0,361
+mcp-atlassian,Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). This integration supports both Confluence & Jira Cloud and Server/Data Center deployments.,172,23,True,0,344
+mcp-clickhouse,An MCP server for ClickHouse that allows executing SQL queries and managing databases and tables.,97,15,True,0,29
+mcp-compass,MCP Compass is a discovery and recommendation service for exploring Model Context Protocol servers using natural language queries.,130,18,True,0,177
+mcp-discord,A Model Context Protocol (MCP) server that provides Discord integration capabilities to MCP clients like Claude Desktop.,120,17,True,0,1439
+mcp-doc,"A Docx document processing service based on the FastMCP library, supporting the creation, editing, and management of Word documents using AI assistants in Cursor.",162,24,True,0,202
+mcp-everything-search,"An MCP server that provides fast file searching capabilities across Windows, macOS, and Linux.",94,14,True,0,10
+mcp-fhir-tools,"A collection of tools for working with FHIR (Fast Healthcare Interoperability Resources) data, designed to be used with Large Language Models via the Model Context Protocol.",173,26,True,0,153
+mcp-filesystem-server,This MCP server provides secure access to the local filesystem via the Model Context Protocol (MCP).,100,16,True,0,141
+mcp-git-ingest,A Model Context Protocol (MCP) server that helps read GitHub repository structure and important files.,102,15,True,0,29
+mcp-github-project-manager,"Vivek Provides comprehensive for managing GitHub projects, milestones, tasks, and sprints.",90,11,True,0,1026
+mcp-grafana,A Model Context Protocol (MCP) server for Grafana providing access to your Grafana instance and its ecosystem.,110,17,True,1,265
+mcp-guide,"A beginner-friendly Model Context Protocol (MCP) server that helps users understand MCP concepts, provides interactive examples, and lists available MCP servers.",161,22,True,0,110
+mcp-harbor,A mcp server for harbor,23,5,True,11,873
+mcp-hfspace,"mcp-hfspace MCP Server connects to Hugging Face Spaces with minimal setup, providing Image Generation capabilities to Claude Desktop.",133,19,True,0,57
+mcp-hk-transport-eta,Get ETA (Estimated Time of Arrival) for public transport in Hong Kong.,70,12,True,0,28
+mcp-hn,,0,0,False,2,68
+mcp-installer,mcp-installer is a server that facilitates the installation of other MCP servers using Claude.,94,15,True,0,10
+mcp-jetbrains,JetBrains JetBrains - - The server proxies requests from client to JetBrains IDE.,81,11,True,0,555
+mcp-jina-ai,"JoeBuildsStuff An MCP server that provides access to Jina AI's powerful web services (page reading, web search, fact checking) through Claude.",142,22,True,0,264
+mcp-knowledge-graph,An improved implementation of persistent memory using a local knowledge graph with a customizable --memory-path.,112,16,True,0,387
+mcp-language-server,"The MCP Language Server is a server that facilitates the integration of language servers with Model Context Protocol (MCP) enabled clients, providing enhanced code navigation and semantic tools.",194,28,True,0,269
+mcp-linear,"MCP Linear is a Model Context Protocol server implementation for the Linear GraphQL API, enabling AI assistants to interact with Linear project management systems.",163,24,True,1,320
+mcp-linkedin,A Model Context Protocol (MCP) server that provides tools to interact with LinkedIn's Feeds and Job API using an unofficial LinkedIn API.,137,23,True,0,38
+mcp-local-rag,mcp-local-rag is a primitive RAG-like web search model context protocol server that runs locally without the need for APIs.,123,22,True,1,10
+mcp-meme-sticky,Create AI generated memes using MCP Meme Sticky. Can converted generated memes into stickers for Telegram or WhatsApp (WA coming soon). â¨ no APIs required â¨.,161,26,True,0,62
+mcp-memory-bank,The Memory Bank MCP Server is designed to create a structured documentation system for context preservation in AI assistant environments.,137,20,True,0,29
+mcp-memory-libsql,"A high-performance, persistent memory system for the Model Context Protocol (MCP) powered by libSQL, providing vector search capabilities and efficient knowledge storage.",170,23,True,0,86
+mcp-minecraft,Minecraft MCP Server powered by Mineflayer API.,47,7,True,0,753
+mcp-mysql-server,This server enables AI models to interact with MySQL databases through a standardized interface.,96,14,True,0,503
+mcp-n8n-workflow-builder,"The n8n Workflow Builder MCP Server is designed to manage n8n workflows using the Model Context Protocol, allowing seamless integration with Claude AI and Cursor IDE.",166,26,True,0,299
+mcp-neovim-server,"Leverages Vim's native text editing commands and workflows, which Claude already understands, to create a lightweight code assistance layer.",140,20,True,16,713
+mcp-nixos,MCP-NixOS is a Model Context Protocol server that stops your AI assistant from making stuff up about NixOS.,107,19,True,18,2223
+mcp-notion-server,"MCP Server for the Notion API, enabling LLM to interact with Notion workspaces. Additionally, it employs Markdown conversion to reduce context size when communicating with LLMs, optimizing token usage and making interactions more efficient.",240,34,True,0,257
+mcp-optimizer,Mathematical Optimization MCP Server with PuLP and OR-Tools support,67,10,True,11,290
+mcp-package-docs,An MCP server providing LLMs with efficient access to package documentation across multiple programming languages and LSP capabilities.,135,18,True,0,205
+mcp-pandoc,"Vells MCP server for seamless document format conversion using Pandoc, supporting Markdown, HTML, PDF, DOCX (.",110,15,True,1,14
+mcp-pdf-tools,"An MCP server that provides PDF manipulation tools, allowing LLMs to perform operations like merging PDFs and extracting pages.",127,19,True,0,38
+mcp-perplexity,"The Perplexity MCP Server provides a Python-based interface to the Perplexity API, offering tools for querying responses, maintaining chat history, and managing conversations.",175,24,True,0,48
+mcp-pinecone,"The Pinecone Model Context Protocol Server for Claude Desktop allows users to read and write to a Pinecone index, facilitating operations like semantic search and document processing.",183,27,True,0,240
+mcp-playwright,Model Context Protocol server that provides browser automation capabilities using Playwright.,93,11,True,0,900
+mcp-replicate,"A Model Context Protocol server implementation for Replicate, allowing users to run Replicate models through a simple tool-based interface.",139,20,True,1,1192
+mcp-request,A general-purpose HTTP request service for interacting with multiple APIs,73,11,True,0,90
+mcp-resend-email,MCP server for sending email by Resend,38,7,True,6,243
+mcp-scholarly,A MCP server to search for accurate academic articles.,54,9,True,0,29
+mcp-selenium,"A Model Context Protocol (MCP) server implementation for Selenium WebDriver, enabling browser automation through standardized MCP clients.",138,17,True,0,179
+mcp-sequentialthinking-tools,An adaptation of the MCP Sequential Thinking Server designed to guide tool usage in problem-solving.,100,16,True,1,14
+mcp-server,The E2B MCP Server enables code interpreting capabilities for the Claude Desktop app using the E2B Sandbox.,107,17,True,3,268
+mcp-server-airbnb,Search for Airbnb listings and get detailed information about specific properties.,82,11,True,0,435
+mcp-server-asana,This Model Context Protocol server implementation of Asana allows you to interact with the Asana API from MCP Clients such as Anthropic's Claude Desktop Application.,165,26,True,0,331
+mcp-server-bear,MCP server for Bear note-taking app,35,7,True,3,199
+mcp-server-chatsum,This MCP Server is used to summarize your chat messages.,56,10,True,0,19
+mcp-server-circleci,"The CircleCI MCP Server is a standardized protocol server that facilitates interaction between large language models (LLMs) and CircleCI, enabling users to perform tasks using natural language commands.",202,28,True,0,201
+mcp-server-commands,"The Model Context Protocol (MCP) server facilitates communication between LLMs and operating systems, allowing for command execution and automation.",148,19,True,1,24
+mcp-server-data-exploration,MCP Server is a versatile tool designed for interactive data exploration.,73,11,True,0,47
+mcp-server-datadog,"The MCP server provides an interface to the Datadog API, enabling seamless management of incidents, monitoring, logs, dashboards, metrics, traces, and hosts.",157,22,True,0,712
+mcp-server-dingtalk,A Model Context Protocol (MCP) server for DingTalk integration.,63,9,True,1,10
+mcp-server-firecrawl,Model Context Protocol (MCP) server implementation that integrates with FireCrawl for advanced web scraping capabilities.,121,15,True,0,170
+mcp-server-flomo,Write notes to Flomo,20,4,True,1,10
+mcp-server-gemini,Gemini MCP Server is a Model Context Protocol server implementation that allows Claude Desktop to interact with Google's Gemini AI models.,138,22,True,0,407
+mcp-server-kubernetes,"Kubernetes Flux159 TypeScript implementation of Kubernetes cluster operations for pods, deployments, services.",110,12,True,0,238
+mcp-server-langfuse,Langfuse Prompt Management MCP Server allows access and management of Langfuse prompts through the Model Context Protocol.,122,17,True,0,28
+mcp-server-neon,Neon MCP Server is an open-source tool that enables natural language interaction with Neon Postgres databases.,110,17,True,0,343
+mcp-server-openai,Query OpenAI models directly from Claude using MCP protocol.,60,9,True,0,19
+mcp-server-playwright,"Automata-Labs-team Enables LLMs to interact with web pages, take screenshots, and execute JavaScript in a real browser environment",130,20,True,0,179
+mcp-server-qdrant,"The mcp-server-qdrant is a Model Context Protocol server designed to integrate with the Qdrant vector search engine, providing a semantic memory layer for storing and retrieving information.",190,29,True,0,10
+mcp-server-reddit,A Model Context Protocol server providing access to Reddit public API for LLMs.,79,13,True,0,103
+mcp-server-serper,A TypeScript-based MCP server that provides web search and webpage scraping capabilities using the Serper API.,110,17,True,0,186
+mcp-server-tree-sitter,"The MCP Tree-sitter Server is a Model Context Protocol server that provides code analysis capabilities using tree-sitter, designed to give AI assistants intelligent access to codebases with appropriate context management.",221,32,True,0,248
+mcp-server-typescript,"Model Context Protocol (MCP) server implementation for DataForSEO, enabling Claude to interact with selected DataForSEO APIs and obtain SEO data through a standardized interface.",178,24,True,0,210
+mcp-server-weread,,0,0,False,1,19
+mcp-server-youtube-transcript,Model Context Protocol server that enables retrieval of transcripts from YouTube videos.,88,12,True,0,40
+mcp-shell-server,A secure shell command execution server implementing the Model Context Protocol (MCP). This server allows remote execution of whitelisted shell commands with support for stdin input.,182,26,True,0,19
+mcp-shrimp-task-manager,"MCP Shrimp Task Manager is an intelligent task management system based on Model Context Protocol (MCP), designed to enhance programming workflows for AI Agents.",160,24,True,0,431
+mcp-simple-arxiv,An MCP server that provides access to arXiv papers through their API.,69,12,True,0,93
+mcp-simple-pubmed,An MCP server that provides access to PubMed articles through the Entrez API.,77,13,True,0,19
+mcp-solver,"A Model Context Protocol (MCP) server that exposes SAT, SMT, and constraint solving capabilities to Large Language Models.",122,18,True,10,324
+mcp-svelte-docs,"A Model Context Protocol (MCP) server that provides a comprehensive reference guide for Svelte 5, helping LLMs provide accurate guidance when users are working with Svelte.",172,26,True,0,267
+mcp-tavily,Tavily MCP Server is a Model Context Protocol server that provides AI-powered web search capabilities using Tavily's search API.,128,21,True,0,154
+mcp-text-editor,Optimized for LLM with efficient partial file access to minimize token usage.,77,12,True,0,403
+mcp-think-tool,A Model Context Protocol (MCP) server implementing the 'think' tool for improving Claude's complex reasoning capabilities.,122,17,True,0,186
+mcp-time-server,,0,0,False,0,46
+mcp-vegalite-server,A Model Context Protocol (MCP) server implementation that provides the LLM an interface for visualizing data using Vega-Lite syntax.,132,20,True,0,19
+mcp-veo2,"This project implements a Model Context Protocol (MCP) server that exposes Google's Veo2 video generation capabilities, allowing clients to generate videos from text prompts or images.",184,27,True,0,102
+mcp-veo3,The MCP Veo 3 Video Generation Server is a Model Context Protocol server that leverages Google's Veo 3 API through the Gemini API to provide advanced video generation capabilities.,180,30,True,0,74
+mcp-workflowy,An MCP server for workflowy,27,5,True,0,120
+mcp4gql,,0,0,False,0,141
+mcp_apifox,,0,0,False,0,10
+mcp_applemusic,,0,0,False,0,112
+mcp_aws_kb,,0,0,False,0,232
+mcp_chrome_google_search,,0,0,False,0,10
+mcp_clickup,,0,0,False,0,20
+mcp_client_configuration_server,,0,0,False,0,73
+mcp_code_executor,"The MCP Code Executor is a server that enables LLMs to execute Python code within a specified environment, supporting incremental code generation and dependency management.",172,25,True,0,116
+mcp_e7f30e97,Provide a service for managing and interacting with model context protocols. Enhance your applications by integrating with external data and tools seamlessly.,158,22,True,0,652
+mcp_git_commit_aider,,0,0,False,0,28
+mcp_github,,0,0,False,0,393
+mcp_github_pera1,,0,0,False,0,10
+mcp_google_map,,0,0,False,0,121
+mcp_google_search,,0,0,False,0,20
+mcp_minecraft_remote,,0,0,False,0,265
+mcp_nftgo_api,,0,0,False,0,20
+mcp_ollama,,0,0,False,0,38
+mcp_osrs,,0,0,False,0,321
+mcp_package_docs,,0,0,False,0,117
+mcp_postgresql_operations,"Enables comprehensive PostgreSQL database monitoring, analysis, and management through natural language queries.",112,12,True,0,986
+mcp_postgresql_server,"Enables AI models to interact with PostgreSQL databases through a standardized interface, supporting operations like queries, table manipulation, and schema inspection.",168,21,True,0,319
+mcp_ripgrep_server,"Provides ripgrep search capabilities to MCP clients like Claude, allowing high-performance text searches across files on your system.",133,19,True,0,95
+mcp_salesforce_connector,"Model Context Protocol server that enables LLMs to interact with Salesforce data through SOQL queries, SOSL searches, and various API operations including record management.",173,24,True,0,474
+mcp_server,一个提供查询鸟滩角色信息、配队、声音、背景故事及攻击的MCP server 数据来自库街区,45,6,True,101,522
+mcp_server_antv,"Model Context Protocol server that provides AntV visualization library documentation and code examples to AI assistants, supporting G2, G6, and F2 libraries for data visualization workflows.",190,26,True,2,80
+mcp_server_atlassian_confluence,,0,0,False,0,92
+mcp_server_chart,,0,0,False,0,348
+mcp_server_chart_334d3da5,A Model Context Protocol server for generating charts using AntV.,65,10,True,0,650
+mcp_server_for_apache_airflow,"Provides a standardized way for MCP clients to interact with Apache Airflow's REST API, supporting operations like DAG management and monitoring Airflow system health.",167,25,True,0,1547
+mcp_server_for_singapore_government_open_data,"Provide seamless access to open datasets and collections from data.gov.sg. Enable searching, metadata retrieval, and filtered dataset downloads for analysis.",157,22,True,0,1879
+mcp_server_kubernetes,,0,0,False,0,163
+mcp_server_llamacloud,,0,0,False,0,235
+mcp_server_restart,,0,0,False,1,28
+mcp_server_taskwarrior,,0,0,False,0,85
+mcp_server_weibo_2,,0,0,False,0,299
+mcp_shell_server_2,,0,0,False,0,10
+mcp_slicer,,0,0,False,0,10
+mcp_stellar_xdr_json,,0,0,False,0,29
+mcp_terminal_3,,0,0,False,0,10
+mcp_test,è¿æ¯ä¸ä¸ªmcp serveræäº¤çæµè¯ã,40,11,True,0,309
+mcp_test_server,Integrate your applications with real-world data and tools seamlessly. Enhance your workflows by leveraging external resources and executing actions dynamically. Experience a standardized way to interact with various data sources and functionalities.,250,33,True,0,188
+mcp_tung_shing,,0,0,False,0,10
+mcp_typesense_server,,0,0,False,0,37
+mcp_wait,,0,0,False,1,37
+mcp_weather_server,A Model Context Protocol (MCP) server that provides weather information using the Open-Meteo API.,97,15,True,0,10
+mcp_webhook,,0,0,False,0,10
+mcp_wolfram_alpha,,0,0,False,0,19
+mcp_wordcounter,,0,0,False,0,19
+mcpfirebird,,0,0,False,8,337
+mcphub,,0,0,False,0,887
+mcpollinations,"A Model Context Protocol (MCP) server that enables AI assistants to generate images, text, and audio through the Pollinations APIs. Supports customizable parameters, image saving, and multiple model options.",207,29,True,8,815
+mcpollinations_multimodal_server,"Generate images, text, and audio from prompts effortlessly. Leverage the Pollinations APIs to enhance your AI assistants with multimodal capabilities. Enjoy a simple setup with no authentication required, making it easy to integrate into your applications.",256,36,True,0,1027
+mediawiki,"Enable Large Language Model clients to interact seamlessly with any MediaWiki wiki. Perform actions such as creating, updating, and searching wiki pages, as well as retrieving file and page history information. Securely connect using OAuth 2.0 tokens to manage wiki content efficiently.",286,43,True,7,2224
+mediawiki-mcp-server,Model Context Protocol (MCP) Server for MediaWiki,49,7,True,2,199
+meilisearch_mcp,,0,0,False,21,255
+meistertask,,0,0,False,8,317
+mem0-mcp,A Model Context Protocol (MCP) server that integrates with Mem0.ai to provide persistent memory capabilities for LLMs.,118,18,True,0,151
+memberstack,,0,0,False,5,480
+memory-bank-mcp,"Memory Bank MCP Server is a centralized service for managing memory bank files remotely, supporting multiple projects and ensuring secure access.",145,21,True,2,275
+memory_palace,"Create and organize virtual memory palaces using spatial memory techniques to enhance learning and recall. Build themed palaces, add rooms and memory items with visual cues, and create guided memory journeys for structured review. Track your progress with analytics and leverage multi-sensory encoding for better retention.",323,47,True,9,2224
+memorybank,,0,0,False,1,10
+memoryforge_ai_with_redis_postgresql_and_qdrant,"The Ultimate Context Intelligence Engine Transform your AI into a memory master with lightning-fast recall and semantic superpowers. MemoryForge AI is the most advanced context management system ever built for AI assistants. Combining blazing-fast Redis caching, rock-solid PostgreSQL persistence, and cutting-edge Qdrant vector search, it gives your AI perfect memory that never forgets and always finds exactly what you need.",427,64,True,0,1364
+mermaid_diagram_generator,"Generate dynamic Mermaid diagrams and charts with AI assistance. Customize styles and export diagrams in multiple formats including PNG, SVG, and Mermaid syntax. Ensure valid Mermaid syntax for multi-round AI interactions to produce accurate visualizations.",257,36,True,0,522
+met_museum_server,"Access the Metropolitan Museum of Art's collection through natural language queries. Search for artworks, retrieve detailed information, and explore various departments effortlessly. Enhance your AI's capabilities with rich art resources and data.",247,34,True,3,665
+metacognitive_monitoring_server,"Provide a structured framework for language models to evaluate and monitor their own cognitive processes, improving accuracy, reliability, and transparency in reasoning. Track knowledge boundaries, classify claims, monitor reasoning quality, and manage uncertainty effectively. Visualize metacognitive states to support technical advising, scientific analysis, decision support, and educational content.",403,48,True,1,188
+metatag-genie,ä¸ä¸ªåºäº Node.js å TypeScript ç MCP æå¡ï¼ç¨äºè¯»åå¾çåæ°æ®,80,22,True,1,37
+mexico-zip-codes,"The Mexico ZIP Codes MCP Server provides comprehensive information on Mexican postal codes, updated daily with official data.",125,18,True,0,20
+microsoft_365_mcp_server,"Softeria - - Model Context Protocol server that enables interaction with Microsoft 365 services (Excel, Calendar, Mail, OneDrive, Teams, etc.",141,18,True,0,1547
+mikrotik,"MikroTik MCP provides a bridge between AI assistants and MikroTik RouterOS devices. It allows AI assistants to interact with MikroTik routers through natural language requests, executing commands like managing VLANs, configuring firewall rules, handling DNS settings, and more.",277,38,True,121,924
+mindmap-mcp-server,A Model Context Protocol (MCP) server for converting Markdown content to interactive mindmaps.,94,13,True,0,19
+minecraft_wiki_server,"Browse the official Minecraft Wiki effortlessly. Search for structures, entities, items, and blocks, and access detailed content with ease. Enjoy multi-language support to explore the wiki in your preferred language.",216,31,True,9,1606
+minimax_mcp_js,"MiniMax-AI JavaScript implementation of MiniMax MCP that enables interaction with MiniMax AI services for image generation, video generation, text-to-speech, and voice cloning through MCP-compatible clients.",207,29,True,9,396
+minimax_mcp_server,"MiniMax-AI Enables MCP clients like Claude Desktop and Cursor to interact with MiniMax APIs for generating speech, cloning voices, creating videos, and generating images.",170,25,True,8,197
+miro_mcp,,0,0,False,2,14
+misttrackmcp,"The MistTrack MCP server allows Claude AI to directly access blockchain data provided by the MistTrack API, offering address analysis, risk assessment, transaction tracking, and fund flow visualization capabilities, with support for multi-layer recursive transaction analysis.",276,37,True,12,481
+mixpanel_mcp_server,,0,0,False,4,397
+mlb_stats_server,"Provide structured access to Major League Baseball statistics through an MCP server. Query and retrieve detailed baseball data including statcast, fangraphs, and baseball reference stats.",187,25,True,0,2224
+mmnt,,0,0,False,2,36
+mobile-mcp,"Mobile Next is an MCP server designed for mobile development and automation across iOS, Android, simulators, emulators, and physical devices.",141,20,True,11,496
+mobile_mcp,,0,0,False,1,302
+mobile_next_mcp_server,"Model Context Protocol server that enables scalable mobile automation through a platform-agnostic interface for iOS and Android devices, allowing agents and LLMs to interact with mobile applications using accessibility snapshots or coordinate-based interactions.",262,35,True,0,501
+model_context_protocol,"A Model Context Protocol (MCP) server for the Pollinations APIs that enables AI assistants like Claude to generate images, text, and audio directly.",148,23,True,1,1496
+modelcontextprotocol,,0,0,False,0,19
+monday,,0,0,False,5,83
+mongo-mcp,A Machine Chat Protocol (MCP) service for MongoDB operations. This service provides a set of tools that allow Large Language Models (LLMs) to interact with MongoDB databases through basic CRUD operations and administrative tasks.,229,34,True,4,82
+mongodb,,0,0,False,4,168
+mongodb-mcp-server,A Model Context Protocol server for interacting with MongoDB Databases and MongoDB Atlas.,89,13,True,1,259
+mongodb_atlas_mcp_server,"An MCP server that enables users to create and manage MongoDB Atlas clusters, users, and network access through natural language commands.",138,21,True,0,143
+mongodb_mcp_server,"MongoDB MCP Server allows any MCP-aware LLM to connect to MongoDB Atlas for admin tasks and to MongoDB databases for data operations, all through natural language. It exposes over 30 tools spanning cluster management and database querying, with granular safety controls like read-only mode and tool disabling.",309,49,True,20,1985
+moosend,,0,0,False,1,28
+motherduck,,0,0,False,0,10
+movie_information_server,"Provide detailed movie and TV show information by searching titles. Retrieve comprehensive data including ratings, cast, genres, plot summaries, and poster images. Enhance your applications with high-quality entertainment metadata from a trusted source.",253,34,True,0,356
+movies-ratings2,Movies-Ratings2 is a powerful MCP server designed to fetch and aggregate movie and TV show ratings from multiple reputable sources.,131,21,True,0,19
+moviesdatabase,"The MoviesDatabase MCP server is a comprehensive platform for accessing extensive information on movies, TV shows, and actors.",126,18,True,0,39
+multi-agent_debate,"Enable structured multi-agent debates between AI personas with formal argumentation, rebuttals, and judgments across multiple rounds.",133,17,True,1,188
+mureka_mcp_server,"SkyworkAI - - Model Context Protocol server that enables AI assistants like Claude to generate lyrics, songs, and background music through Mureka's APIs.",153,22,True,4,260
+myfirstmcp,"Provide a basic implementation of the Model Context Protocol server to enable integration of LLMs with external tools and resources. Facilitate dynamic interaction with data and actions through a standardized JSON-RPC interface. Simplify the development of LLM applications by exposing tools, resources, and prompts.",316,45,True,2,363
+myhealthbox,The myHealthbox MCP server provides access to a comprehensive database of medical products and healthcare information.,118,16,True,0,310
+mymcpservercasper,,0,0,False,0,92
+mysql,,0,0,False,10,228
+mysql_mcp_server,MySQL MCP Server is a Model Context Protocol implementation that facilitates secure interaction between AI applications and MySQL databases.,140,19,True,0,28
+n8n-mcp,"Model Context Protocol server that provides AI assistants with comprehensive access to n8n node documentation, properties, and operations for effective workflow automation.",172,22,True,27,694
+n8n-mcp-server,A Model Context Protocol (MCP) server that allows AI assistants to interact with n8n workflows through natural language.,120,18,True,0,423
+n8n-workflow-builder,"The n8n Workflow Builder MCP Server is designed to manage n8n workflows, providing tools for workflow management and execution management.",138,20,True,0,314
+n8n_workflow_automation_server,"Provide AI assistants with comprehensive access to n8n workflow automation nodes, including detailed node properties, operations, and documentation.",148,18,True,0,2091
+n8n_workflow_builder_mcp_server,"REST API interface, supporting workflow creation, validation, and export.",73,9,True,14,675
+n_lobby,,0,0,False,12,238
+nacos-mcp-router,Nacos MCP Routeræ¯ä¸ä¸ªåºäºMCPå®æ¹æ åSDKå®ç°ççMCP Serverãå®æä¾äºä¸ç»å·¥å·ï¼æä¾MCP Serveræ¨èãååãå®è£åä»£çå¶ä»MCP Serverçåè½ï¼å¸®å©ç¨æ·æ´æ¹ä¾¿çä½¿ç¨MCP Serveræå¡ã,227,61,True,3,432
+nanci_literature_review_assistant,"Conduct comprehensive literature reviews efficiently by searching research papers, retrieving detailed paper content, and automatically formatting citations with clickable links. Enhance your research workflow with smart references and easy access to relevant academic resources. Integrate seamlessly with your research tools to streamline paper discovery and review.",367,46,True,0,791
+nasa-mcp-server,"A Model Context Protocol (MCP) server for NASA APIs, providing a standardized interface for AI models to interact with NASA's vast array of data sources.",153,26,True,12,278
+nasa_mcp_server,,0,0,False,0,292
+nationality_detection_service,Provide nationality detection capabilities by analyzing input data. Enable applications to identify and classify nationalities efficiently. Enhance user experience with accurate and fast nationality recognition.,211,25,True,0,189
+nbot_search,The nbot_search MCP allows users to perform advanced news searches with location and time sensitivity filters.,110,16,True,1,37
+needle_mcp_server,Claude-powered searches using Needle through the Claude Desktop application.,76,10,True,8,357
+netlify,,0,0,False,4,165
+news67,News67 MCP Server is a cutting-edge solution for accessing real-time and historical news content from thousands of trusted online sources worldwide.,148,23,True,0,107
+news_feed_python_server,"Provide a data feed of Blockbeats RSS to large language models, enabling them to answer user queries about news and information. Serve as an MCP server exposing news content via HTTP for seamless integration with LLM applications. Facilitate easy testing and interaction through a web-based MCP inspector UI.",308,49,True,2,356
+newscafapi,"The NewscafAPI MCP Server provides access to the latest news headlines from various trusted sources, offering JSON metadata for easy integration.",145,21,True,0,259
+newsnow,,0,0,False,1,27
+next-mcp-server,The Next.js MCP Server is a tool designed to analyze and extract detailed information about API routes in a Next.js application.,128,23,True,0,19
+notion,,0,0,False,8,165
+notion-mcp,"A Model Context Protocol (MCP) server implementation for Notion integration, providing a standardized interface for interacting with Notion's API. Compatible with Claude Desktop and other MCP clients.",200,28,True,3,132
+notion-mcp-server,"This project implements an MCP server for the Notion API, allowing integration with LLMs.",89,14,True,5,77
+notion-server,"A Model Context Protocol (MCP) server that provides seamless integration with Notion, enabling Language Models to interact with your Notion workspace through standardized tools.",177,24,True,2,278
+notion_b1b71398,Integrate your applications with Notion seamlessly.,51,6,True,0,2107
+notion_powerpoint_generator,Automatically generate PowerPoint presentations from Notion pages using local templates. Convert Notion databases into styled slides with automatic color themes and font styling. Manage and save presentations seamlessly with a Flask web server interface.,254,34,True,0,2139
+npm-helper,"A Model Context Protocol (MCP) server providing tools for NPM package management and dependency updates. Helps LLMs like Claude interact with npm packages, search npm registry, and keep dependencies up-to-date.",210,32,True,10,375
+npm_sentinel_mcp,"Provide AI-powered real-time analysis and intelligence on NPM packages, including security, dependencies, performance, and quality metrics. Enable faster and safer package management decisions by integrating with Claude and Anthropic AI. Deliver comprehensive insights such as vulnerability scanning, download trends, and maintenance status to optimize your npm ecosystem.",372,49,True,19,2202
+nrepl_mcp_server,,0,0,False,0,10
+ns_travel_information_mcp_server,An MCP server that provides access to NS (Dutch Railways) travel information.,77,12,True,0,195
+numbers-translator,The numbers-translator MCP server converts numerical values into their word representations.,92,12,True,1,10
+nutritionix_mcp_server,"An MCP server that integrates with the Nutritionix API to provide nutrition data, meal insights, and food logging capabilities. Ideal for AI agents managing health, fitness, or dietary workflows.",195,29,True,2,55
+nx_mcp_server,"A Model Context Protocol server implementation for Nx, providing LLMs with deep access to monorepo structures.",110,16,True,2,47
+oci-documentation-mcp-server,The OCI Documentation MCP Server is designed to facilitate access to and search through OCI documentation using the Model Context Protocol.,139,21,True,0,160
+octagon,"Extensive real-time Public Market (stocks, financial data, SEC, transcripts, 13-F) & Private Market Intelligence (private companies, funding, investors, M&A, debts, deep research). Perfect for investors, asset managers, & developers. For full access to Octagon Agents, sign up here: https://app.octagonai.co",307,43,True,3,57
+octodet-elasticsearch-mcp,Octodet Read/write Elasticsearch mcp server with many,53,8,True,0,466
+odinfun-mcp,,0,0,False,17,132
+office-powerpoint-mcp-server,"A MCP server for PowerPoint manipulation using python-pptx, providing tools for creating, editing, and manipulating PowerPoint presentations.",141,18,True,0,401
+office-word-mcp-server,"A Model Context Protocol (MCP) server for creating, reading, and manipulating Microsoft Word documents.",103,14,True,0,260
+office_word_document_server,"Enable AI assistants to create, read, and manipulate Microsoft Word documents through a standardized interface. Perform rich document editing operations such as adding content, formatting text and tables, merging documents, and applying document protection. Streamline Word document workflows by integrating powerful document management and formatting capabilities into your AI applications.",391,50,True,0,2217
+oh-card-helper-mcp-server,"OHå¡æ¢ç´¢å·¥å·æ¯åºäºFastMCPçäº¤äºå¼åºç¨ï¼éè¿å¾åæå°ææ¯å¸®å©ç¨æ·è¿è¡èªææ¢ç´¢ãéæºæ½åçå¾åå¡çåç²¾å¿è®¾è®¡çå¼å¯¼é®é¢ï¼è®©ç¨æ·æ¢ç´¢åå¿ä¸çï¼è·å¾æ°çè§è§ä¸å¯åã
+
+OH Cards Explorer is an interactive application based on FastMCP that facilitates self-exploration through image projection techniques. Using randomly drawn cards and thoughtfully designed questions, users can explore their inner world and gain new perspectives.",495,109,True,0,260
+ohcardhelper-for-playground,,0,0,False,0,234
+okx_server,"Fetch real-time cryptocurrency price data and historical candlestick information from the OKX exchange. Access market insights effortlessly through a simple tool interface, ensuring you stay updated with the latest trends. Enhance your trading strategies with reliable and timely data at your fingertips.",304,43,True,2,659
+old-english-translator,The Old English Translator MCP Server is a tool for converting modern English phrases into Old English.,103,17,True,0,28
+open-streetmap-mcp,An OpenStreetMap MCP server implementation that enhances LLM capabilities with location-based services and geospatial data.,123,16,True,0,104
+open-weather13,The open-weather13 MCP server provides real-time and forecast weather data for any location worldwide.,102,16,True,0,109
+open_book,Provide a flexible MCP server that integrates external data and tools to enhance LLM applications. Enable dynamic access to resources and execution of actions through a standardized protocol. Facilitate seamless interaction between language models and real-world context for improved AI workflows.,297,42,True,1,355
+open_library_mcp_server,"Enable AI assistants to search and retrieve detailed book and author information from the Open Library. Provide structured, consistent JSON responses for book titles, author details, and cover images. Enhance AI capabilities with comprehensive book and author data access via a standardized protocol.",300,43,True,0,1906
+openai,,0,0,False,23,351
+openai_agent_library,Enhance your applications with powerful language model capabilities. Integrate seamlessly with external data and tools to create intelligent agents that can perform complex tasks. Empower your projects with dynamic interactions and real-world data manipulation.,261,35,True,11,2094
+openapi-mcp-server,A Model Context Protocol (MCP) server for Claude/Cursor that enables searching and exploring OpenAPI specifications through oapis.org.,134,19,True,0,196
+openapi_mcp_server,Enable exploration and understanding of OpenAPI specifications through a simple interface. Retrieve overviews and detailed explanations of API operations in plain language to assist with API code generation and comprehension. Supports both JSON and YAML formats and integrates seamlessly with Claude Desktop and Cursor clients.,327,45,True,2,2159
+openproject_integration_server,"Enable AI agents to interact seamlessly with your self-hosted OpenProject instance by creating, retrieving, updating, and deleting projects and tasks. Facilitate project management automation through a serverless MCP interface deployed on Netlify. Connect remote clients securely using SSE bridging tools for real-time operations.",330,45,True,0,525
+openstreetmap_location_services_server,"Enable LLMs to interact with rich geospatial data and location-based services from OpenStreetMap. Perform geocoding, routing, neighborhood analysis, and find points of interest to enhance location-aware applications. Optimize meeting points, analyze commutes, and locate EV charging or parking facilities seamlessly.",316,42,True,0,1567
+opentofu_registry,,0,0,False,0,39
+openwebsearch,"Web search using free multi-engine search (NO API KEYS REQUIRED) — Supports Bing, Baidu, DuckDuckGo, Brave, Exa, Github, Juejin, and CSDN.",138,21,True,5,2004
+opik_mcp_server,"Integrate seamlessly with your IDE and access all Opik features through a standardized protocol. Manage prompts, projects, and metrics efficiently with a unified interface. Leverage multiple transport options for flexible integration into various environments.",260,34,True,19,2224
+opsnow_cost_mcp_server,This is a Proof of Concept (PoC) project by OpsNow to provide cost exploration capabilities through Claude MCP (Model Context Protocol).,136,21,True,0,660
+ortto,,0,0,False,2,38
+osmosis_agent_toolkit,,0,0,False,0,82
+osp_marketing_tools_mcp_server,Enables seamless integration with any LLM client supporting MCP for creating and optimizing technical content and product positioning using Open Strategy Partners' methodologies.,178,23,True,6,365
+oss-mcp,,0,0,False,1,28
+oxylabs,"The Oxylabs MCP server provides a bridge between AI models and the web. It enables them to scrape any URL, render JavaScript-heavy pages, extract and format content for AI use, bypass anti-scraping measures, and access geo-restricted web data from 195+ countries.",263,44,True,3,39
+oxylabs_mcp_server,"Oxylabs Web Scraper API to fetch and process web content with flexible options for parsing and rendering pages, enabling efficient content extraction from complex websites.",172,25,True,9,226
+package_registry_server,"Enable AI assistants and agents to search multiple package registries and retrieve up-to-date package information. Access detailed metadata, version history, and statistics for packages across NPM, crates.io, NuGet, PyPI, and Go modules. Enhance your AI workflows with real-time package data from popular ecosystems.",316,47,True,13,2100
+paelladoc,PAELLADOC is an AI-First Development framework implementing the Model Context Protocol (MCP) to enhance LLM interactions with external tools and context.,153,22,True,0,307
+pagerduty,,0,0,False,1,10
+paper_search,"Search and download academic papers from multiple sources like arXiv and PubMed. Enhance your research workflow with seamless integration into LLM applications, allowing for efficient access to scholarly content.",212,29,True,13,1897
+paperswithcode_client,"Interface with the PapersWithCode API to access a wealth of research information. Retrieve details about papers, authors, conferences, and methods effortlessly, enhancing your AI agent's capabilities. Simplify your research process with powerful tools for searching and explaining academic papers.",297,40,True,0,2224
+paraphrase-genius,Paraphrase Genius is a sophisticated MCP server designed for efficient text paraphrasing.,89,12,True,0,10
+paraphrasing-tool1,Paraphrasing Tool1 is a text rewriting service using advanced machine learning to rephrase content while ensuring originality and correcting grammatical errors.,160,21,True,0,10
+passage-of-time-mcp,"The 'Passage of Time' Model Context Protocol (MCP) Server equips language models with temporal awareness and time calculation abilities, enhancing their understanding of the passage of time.",190,27,True,0,172
+paws-on-mcp,"Paws-on-MCP is a comprehensive Model Context Protocol (MCP) server implementing the latest MCP 2025-03-26 specification, designed to demonstrate advanced MCP capabilities.",171,25,True,0,74
+paypal,,0,0,False,1,19
+pdf_reader_mcp_server,"Empowers AI agents to securely read and extract information (text, metadata, page count) from PDF files within project contexts using a flexible MCP tool.",154,24,True,1,14
+pdf_to_markdown_converter,Convert PDF files into Markdown format effortlessly.,52,7,True,0,1041
+pdf_tools,"Provide powerful PDF manipulation capabilities including rendering pages as images, merging pages, extracting metadata and text, and creating snippets. Enable both local and remote PDF operations such as downloading and combining documents. Enhance your workflows with seamless PDF processing through a standardized protocol interface.",335,44,True,10,1941
+penpot-mcp,"Penpot MCP is a revolutionary Model Context Protocol (MCP) server that bridges the gap between AI language models and Penpot, the open-source design and prototyping platform. This integration enables AI assistants like Claude (in both Claude Desktop and Cursor IDE) to understand, analyze, and interact with your design files programmatically.
+
+ð¯ Key Benefits
+ð¤ AI-Native Design Analysis: Let Claude AI analyze your UI/UX designs, provide feedback, and suggest improvements
+â¡ Automated Design Workflows: Streamline repetitive design tasks with AI-powered automation
+ð Intelligent Design Search: Find design components and patterns across your projects using natural language
+ð Design System Management: Automatically document and maintain design systems with AI assistance
+ð¨ Cross-Platform Integration: Works with any MCP-compatible AI assistant (Claude Desktop, Cursor IDE, etc.)",897,128,True,9,367
+pentestthinking,"""PentestThinkingMCP: AI-Driven Multi-Stage Penetration Testing Framework Developed by Mohammad Ibrahim Saleem, Cybersecurity Researcher, University of Houston PentestThinkingMCP is an AI-powered MCP (Model Context Protocol) server designed to automate and optimize penetration testing workflows. It plans complex, multi-stage attack paths using intelligent reasoning methods such as Beam Search and Monte Carlo Tree Search (MCTS)—enabling efficient, strategic, and adaptive exploitation in both real-world and CTF environments. 🚀 Core Features: AI-generated step-by-step attack recommendations Smart tool suggestions aligned with vulnerability context Critical path analysis to maximize impact with minimal noise Autonomous attack chain simulation with dynamic environment modeling This tool helps red teamers, researchers, and ethical hackers move beyond traditional one-off exploits to adopt a strategic, AI-assisted offensive mindset.""",938,126,True,1,517
+perplexity-mcp,"A Model Context Protocol (MCP) server that provides web search functionality using Perplexity AI's API, compatible with the Anthropic Claude desktop client.",156,23,True,0,66
+persistent_knowledge_graph,Enable Claude/Cursor or other AI Tools with MCP Support to remember user information across chats using a local knowledge graph.,128,21,True,0,1783
+pg-mcp-server,unknown,7,1,True,3,83
+phone_mcp_plugin,"MCP that enables AI assistants to control Android phones, allowing functions like making calls, sending messages, taking screenshots, and accessing contacts through natural language commands.",191,25,True,0,765
+phonepi-mcp,"PhonePi MCP enables seamless integration between desktop AI tools and your smartphone, providing 23+ direct actions including SMS messaging, phone calls, contact management, snippet creation and search, clipboard sharing, notifications, battery status checks, and remote device controls.",287,37,True,19,610
+picgomcp,,0,0,False,1,165
+pickapicon-mcp,a mcp server help developer to get svg simply and quickly with LLM,66,13,True,2,46
+pinecone_developer_mcp,,0,0,False,0,1205
+pinnacle-odds,"The Pinnacle Odds MCP Server provides a RESTful service for real-time and historical sports odds, scores, and results.",118,19,True,0,96
+pinterest_mcp_server,Search for images and retrieve information from Pinterest.,58,8,True,0,525
+pipedrive,,0,0,False,10,166
+pipefy,,0,0,False,12,342
+plane_mcp_server,"Model Context Protocol server that enables AI interfaces to seamlessly interact with Plane's project management system, allowing management of projects, issues, states, and other work items through a standardized API.",217,31,True,43,1102
+playwright_automation_server,"Enable LLMs to automate and interact with web browsers using Playwright. Perform actions like taking screenshots, generating test code, scraping web pages, and executing JavaScript in real browser environments. Enhance your AI agents with powerful browser automation capabilities seamlessly integrated via MCP.",310,42,True,0,2224
+playwright_browser_automation_server,"Enable LLMs to interact with web pages through structured accessibility snapshots for fast, reliable browser automation without relying on vision models.",153,21,True,0,2223
+playwright_mcp,,0,0,False,0,781
+playwright_mcp_337a0ae2,"Model Context Protocol server that provides browser automation capabilities using Playwright, enabling LLMs to interact with web pages through structured accessibility snapshots without requiring screenshots or visually-tuned models.",233,29,True,0,482
+playwright_server,"Leverage powerful browser automation tools to navigate, interact, and capture content from web pages. Simplify your web testing and scraping tasks with a user-friendly interface for managing notes and executing browser commands. Enhance your productivity by integrating seamless web interactions into your applications.",319,44,True,44,1722
+playwright_with_stealth_mcp_server,"Automate browser interactions effortlessly. Enable your LLMs to navigate web pages, capture screenshots, generate test scripts, and execute JavaScript in real-time. Enhance your automation capabilities with seamless integration into your development environment.",262,33,True,0,1937
+plugged_in_random_number_generator,,0,0,False,0,74
+pocket,,0,0,False,1,28
+podcast-xyzrank-mcp,podcast-xyzrank-mcp è·åå¼å¾æ¶å¬åæ¨èçæ­å®¢ï¼æ¥è¯¢æ­å®¢åºç¡ãæ­æ¾æ°æ®ã,95,28,True,0,192
+pok_mon,,0,0,False,0,819
+pokemon-go1,"The Pokemon Go1 MCP Server is a comprehensive resource for Pokemon Go enthusiasts, providing a wide range of tools and data to enhance your gameplay experience.",160,26,True,0,419
+pokepaste,,0,0,False,0,10
+poker_win_calculator,Calculate your chances of winning in poker games with ease. Utilize advanced algorithms to analyze your hand and make informed decisions. Enhance your poker strategy and improve your gameplay with this powerful tool.,216,33,True,2,2134
+postgresql_database_management_server,"Analyze, manage, and optimize your PostgreSQL databases effortlessly. Streamline your database operations with powerful tools for debugging, schema management, and data migration. Enhance performance monitoring and ensure your database runs smoothly with real-time insights and recommendations.",294,37,True,0,2206
+postgresql_mcp_server,"HenkDz Model Context Protocol server that enables powerful PostgreSQL database management capabilities including analysis, schema management, data migration, and monitoring through natural language interactions.",211,24,True,32,597
+postgrest,It allows LLMs perform database queries and operations on Postgres databases via .,82,12,True,0,27
+postman_mcp_server,Expose your automated API tools as MCP-compatible services to integrate with LLM clients. Easily test and connect your API workflows with tools like Claude Desktop or Postman Desktop Application. Simplify API key management and extend functionality by adding new tools generated from Postman collections.,304,45,True,36,2118
+postmark,,0,0,False,17,364
+pote,Pote lists all a lot of dog breed information with wiki pages for over 200 dog breeds.,86,17,True,4,1129
+powerpoint_manipulation_server,"Create, edit, and manipulate PowerPoint presentations effortlessly. Utilize a range of tools to automate your presentation tasks and enhance your workflow. Streamline your PowerPoint experience with powerful features at your fingertips.",236,31,True,0,2178
+powershell_exec_server,"Execute PowerShell commands securely with controlled timeouts and input validation. Retrieve system information, manage services, monitor processes, and generate scripts dynamically using templates. Benefit from built-in security features that block dangerous commands and ensure consistent JSON-formatted outputs for automation workflows.",339,42,True,14,2215
+premier-league-live-scores,"The Premier League Live Scores MCP Server provides real-time and comprehensive data for the English Premier League, catering to developers, analysts, and football enthusiasts.",175,25,True,0,28
+price_mcp_server,Enable dynamic pricing capabilities for your applications. Integrate real-time pricing data and tools to enhance user experience and decision-making. Streamline your pricing strategies with a robust and flexible server solution.,228,32,True,2,784
+priceline-com-provider,"The Priceline-com-Provider MCP Server is a platform designed to help users find the best travel deals, including hotels, car rentals, and flights.",146,24,True,0,1434
+prisma,,0,0,False,3,786
+product-lookup-by-upc-or-ean,The product-lookup-by-upc-or-ean server provides access to a vast database of products using various barcode formats.,117,20,True,0,28
+productboard_mcp,,0,0,False,0,92
+project_explorer,,0,0,False,6,262
+prompt_server,"Provide a high-performance API-driven prompt management server that offers a rich library of prompts for AI programming tools. Enable secure access to both public and private prompt collections with multiple authentication methods. Optimize prompt retrieval with features like popularity sorting, category management, and fault tolerance to enhance AI workflows.",362,51,True,0,1855
+property-records-search,The Property Records Search MCP Server is a tool for accessing property records and conducting address searches within the USA.,127,20,True,0,37
+property-report,Aigeon AI Property Report is a Python-based server application designed to interact with a property records search API.,119,19,True,0,19
+proxmox_2,,0,0,False,0,145
+pubchem_data_access_server,"Provide seamless access to PubChem chemical and bioassay data through a standardized MCP interface. Search compounds, retrieve detailed chemical and bioassay information, and query molecular properties to enhance your chemical data workflows.",242,32,True,0,1941
+pubchem_mcp_server,The PubChem MCP server is designed to extract basic chemical information about drugs using the PubChem API.,107,17,True,0,55
+public-apis-mcp,æä¾å¯¹ [public-apis](https://github.com/public-apis/public-apis) æ°æ®åºçæºè½è®¿é®åç®¡çåè½ãä¸ºå¼åèæä¾ä¾¿æ·çå¬å± API åç°ãæç´¢åéææå¡ãéè¿æ ååç MCP åè®®ï¼æ¨å¯ä»¥è½»æ¾å°å¨åç§ AI å©æåå¼åå·¥å·ä¸­éæä¸°å¯çå¬å± API èµæºã,303,89,True,14,238
+pubmed_enhanced_search_server,"Search and retrieve academic papers from the PubMed database with enhanced tools. Utilize features like MeSH term lookup, publication statistics, and structured PICO-based evidence searches to streamline your research process.",226,31,True,0,1237
+pubmed_mcp_server,,0,0,False,0,28
+pubmedsearch,"Search and retrieve academic papers from the PubMed database effortlessly. Access detailed information including titles, authors, journals, abstracts, and DOIs with ease. Enhance your research capabilities by integrating this server into your workflow.",252,33,True,2,920
+puppeteer,Browser automation and web scraping,35,5,True,7,364
+pushbullet,,0,0,False,1,19
+pusher,,0,0,False,1,10
+pushover_mcp,,0,0,False,1,10
+python_safe_sandbox_execution_server,Execute Python code snippets securely within a sandboxed environment that disables dangerous functions and modules. Safely run code with support for common standard libraries and receive detailed output including variable definitions. Prevent malicious operations such as file access or network requests while providing clear error feedback on execution failures.,363,49,True,0,1851
+qgis_2,,0,0,False,0,205
+qr_code_server,"Generate QR codes effortlessly for various content types like URLs, WiFi credentials, and contact information. Customize size and format to suit your needs, and integrate seamlessly with your applications using the Model Context Protocol.",238,34,True,0,187
+quick-email-verification,The Quick Email Verification MCP server enhances email marketing by verifying email addresses to improve deliverability and protect IP reputation.,146,20,True,0,27
+quick_chart_server,"Interact with Quick Chart to generate and retrieve chart images seamlessly. Enhance your AI agents with standardized charting capabilities, making data visualization effortless and efficient.",191,25,True,1,190
+quickbooks,,0,0,False,21,190
+quickchart_server,,0,0,False,1,191
+quotes15,Quotes15 MCP Server provides access to a vast collection of famous quotes in multiple languages.,96,15,True,0,28
+quotes21,Quotes21 MCP Server provides a simple and efficient way to retrieve random quotes.,82,13,True,0,10
+ragrabbit_mcp,Access any documentation indexed by RagRabbit Open Source AI site search,72,11,True,0,40
+rails-mcp-server,"A Ruby implementation of a Model Context Protocol (MCP) server for Rails projects, allowing LLMs to interact with Rails projects.",129,20,True,0,147
+raindrop,,0,0,False,10,224
+random_number_mcp,"Production-ready MCP server that provides LLMs with essential random generation abilities, including random integers, floats, choices, shuffling, and cryptographically secure tokens.",182,22,True,6,296
+rapidocr-mcp,RapidOCR MCP Server is a Model Context Protocol server that provides an easy-to-use OCR interface.,98,17,True,0,38
+react_native_skia_animation_thinking_tool,"Analyze and solve React Native Skia animation challenges with structured thinking. Break down complex problems, explore techniques, and optimize performance for stunning visual effects. Enhance your animation workflow with a systematic approach to design and implementation.",274,36,True,0,368
+real-time-amazon-data,"The Real-Time Amazon Data MCP Server provides real-time access to Amazon's product data, ideal for developers, marketers, and researchers.",138,22,True,0,278
+real-time-events-search,"The Real-Time Events Search MCP Server provides fast, reliable, and comprehensive search capabilities for real-time events worldwide.",133,19,True,0,38
+real-time-image-search,Aigeon AI's Real-Time Image Search is a Python-based server application designed for efficient and customizable image searches across the web.,142,23,True,0,19
+realtime_websearch,Aigeon AI Real-Time Web Search is a Python-based server application designed to provide real-time organic search results from across the web.,141,24,True,0,37
+realtor16,Realtor16 MCP Server provides comprehensive real estate data access.,68,9,True,0,152
+realty_in_us,"Aigeon AI Realty in US is a Python-based server application designed to interact with the Realty in US API, providing users with tools to access and manipulate real estate data.",177,31,True,0,274
+recipe-and-ingredient-analysis,Recipe and Ingredient Analysis MCP Server is designed to transform plain text ingredients into structured data for recipe apps.,127,19,True,0,89
+recipe-food-nutrition,"The Recipe Food Nutrition MCP Server provides access to a comprehensive database of recipes, packaged foods, and menu items, with advanced search and nutritional analysis capabilities.",184,26,True,0,263
+recraft_ai_mcp_server,"An MCP server that integrates with Recraft AI to enable generation and manipulation of high- raster and vector images through like image generation, editing, vectorization, background removal, and upscaling.",207,29,True,0,457
+reddit,,0,0,False,5,273
+reddit-mcp,This repository contains a Model Context Protocol server implementation for Reddit that allows AI assistants to access and interact with Reddit content through PRAW (Python Reddit API Wrapper).,193,28,True,0,474
+reddit-meme,The Reddit Meme MCP Server provides real-time access to memes sourced directly from Reddit.,91,15,True,0,136
+reddit3,The `reddit3` MCP server provides powerful tools for interacting with Reddit's wide array of data.,98,16,True,0,29
+reddit34,"The Reddit34 MCP Server provides tools to interact with Reddit data, enabling exploration and analysis of Reddit activities and trends.",135,20,True,0,68
+reddit_content_fetcher,"Fetch and analyze Reddit content including hot threads, detailed posts, and comments from any subreddit. Support various post types such as text, link, and gallery to provide comprehensive Reddit insights. Enhance your applications with real-time Reddit data and analysis tools.",278,41,True,0,1034
+redfin-com-data,The Redfin-Com-Data MCP Server provides an unofficial interface to access real-time real estate data from Redfin.com.,117,20,True,0,255
+redis,"A Model Context Protocol server that provides access to Redis databases, enabling LLMs to interact with Redis key-value stores through standardized tools.",154,23,True,0,162
+redis_e1114467,"Enable AI agents to manage and search data in Redis using natural language queries. Seamlessly integrate with MCP clients to interact with Redis data structures like hashes, lists, sets, streams, and more.",205,32,True,0,2193
+redis_mcp,,0,0,False,11,361
+rednote_content_access_server,"Access and interact with Xiaohongshu (RedNote) content seamlessly through a Model Context Protocol server. Authenticate, search notes by keywords, and retrieve note content via URLs with ease. Simplify integration of RedNote data into your AI workflows and tools.",263,38,True,0,1583
+reference_servers,Explore a variety of implementations that enhance Large Language Models with secure access to tools and data sources. Leverage these reference servers to integrate advanced functionalities into your applications effortlessly. Start building your own MCP server or utilize existing ones to unlock new capabilities for your LLMs.,327,47,True,1,644
+remote_shell_server,Execute shell commands remotely with detailed output and configurable options. Manage remote shell sessions securely with support for custom working directories and timeouts. Integrate seamlessly with MCP-compatible clients via SSE or stdio transports.,252,34,True,1,188
+replicate_flux_mcp,,0,0,False,0,104
+repomix,"Repomix is a tool that packs your codebase into AI-friendly formats, making it easier to use with AI tools like LLMs.",117,22,True,0,160
+repomix_cf2f4f05,"Pack your entire codebase into a single, AI-friendly file optimized for large language models and AI tools. Easily generate comprehensive, token-counted, and optionally compressed representations of your repository for efficient AI analysis and code review. Integrate seamlessly with AI assistants via MCP to automate codebase packaging and inspection workflows.",362,51,True,0,1345
+reverse-geocoding-and-geolocation-service,The Reverse Geocoding and Geolocation Service MCP Server provides geographical insights using latitude and longitude coordinates.,129,16,True,0,58
+rhino,,0,0,False,11,366
+rijksmuseum_mcp_server,"Allows you to search for artworks, retrieve detailed information about specific artworks, access image tiles for artworks, and explore user-created collections from the Rijksmuseum.",181,25,True,6,169
+ringcentral,,0,0,False,4,57
+rocketreach,,0,0,False,2,28
+rollbar_mcp_server,"MCP server implementation that enables LLMs to interact with Rollbar error tracking data, allowing users to list and analyze errors, view occurrences, track deployments, and access project information.",201,28,True,10,257
+routing-number-bank-lookup,"The Routing Number Bank Lookup MCP Server provides detailed bank information based on routing numbers, supporting both ACH and wire transactions.",145,21,True,0,19
+rss3_mcp_server,"RSS3-Network An MCP server implementation that integrates the RSS3 API, allowing users to query data from decentralized chains, social media platforms, and the RSS3 network through natural language.",198,29,True,32,588
+runno_mcp,`@runno/mcp` is a Model Context Protocol server that provides a secure code execution environment for AI assistants.,116,18,True,0,176
+salesforce-mcp-server,"An MCP (Model Context Protocol) server implementation that integrates Claude with Salesforce, enabling natural language interactions with your Salesforce data and metadata. This server allows Claude to query, modify, and manage your Salesforce objects and records using everyday language.",288,39,True,13,282
+salesforce_4,,0,0,False,0,99
+sbwsz-mcp,ç¨äºä¸ä¸æºçä¸­æå¡æ¥å¤§å­¦é¢åºå¢(sbwsz.com)APIäº¤äºçMCPæå¡ç«¯,80,23,True,6,260
+schooldigger-k-12-school-data-api,"The SchoolDigger K-12 School Data API MCP Server provides comprehensive data on schools and districts across the U.S., useful for analysis and data display.",156,26,True,0,93
+schwab,The Schwab MCP Server is a comprehensive solution for researching investments and staying updated with the latest market news.,126,19,True,0,244
+scientific_computation_mcp_server,This MCP server enables users to perform scientific computations regarding linear algebra and vector calculus through natural language. The server is designed to bridge the gap between users and powerful computational libraries such as NumPy and SymPy. Its goal is to make scientific computing more accessible.,310,46,True,26,2222
+scientific_method_server,"Guide language models through rigorous scientific reasoning by structuring the inquiry process from observation to conclusion. Enable systematic hypothesis testing, experimental design, and evidence evaluation to improve model transparency and accuracy. Facilitate iterative refinement of scientific understanding for enhanced causal analysis and problem-solving.",363,44,True,1,1783
+scrapeninja,ScrapeNinja is a high-performance web scraping MCP server designed to tackle common challenges encountered by developers when scraping various websites.,152,21,True,0,20
+scrapi_mcp,,0,0,False,0,28
+scraptik,"ScrapTik is a robust TikTok scraping solution designed to unlock TikTok data at scale, offering seamless access to a wide array of data from the TikTok mobile app.",163,28,True,0,10
+search-server,"Search MCP Server is a search service implementation based on the MCP protocol, supporting multiple search engines and seamless integration with tools like Cursor and Claude Desktop.",182,27,True,1,10
+search1api_mcp_server,Model Context Protocol (MCP) server that provides search and crawl functionality using Search1API.,98,13,True,4,320
+search_for_restaurants_in_korea,"Access restaurant information effortlessly from Diningcode.com. Search for restaurants by location or food type and retrieve detailed information including ratings, menus, and reviews. Simplify your data extraction without the hassle of web scraping.",250,34,True,0,521
+seeking-alpha,The Seeking Alpha MCP server provides comprehensive access to a wealth of financial data and insights.,102,16,True,0,141
+segment,,0,0,False,4,39
+semantic_scholar_academic_research_mcp,"Provide AI assistants with seamless access to Semantic Scholar's extensive academic database for advanced paper discovery, author research, citation analysis, and content exploration. Enable natural language search, bulk data processing, and detailed academic insights to enhance research workflows. Empower users to efficiently explore millions of research papers and citation networks.",387,51,True,0,2147
+semgrep,,0,0,False,1,53
+sendinblue,,0,0,False,2,146
+sentry,,0,0,False,5,119
+sentry-mcp,Sentry-MCP is a prototype remote MCP server acting as middleware to the upstream Sentry API provider.,101,17,True,0,152
+sequential_thinking_server,"Enable structured sequential thinking to break down complex problems into logical steps, track reasoning chains, and visualize thinking pathways. Manage and validate reasoning processes while integrating seamlessly with a Memory Bank system for storing and retrieving thought patterns. Enhance problem-solving with predefined reasoning templates and a comprehensive tagging system.",381,50,True,0,1637
+sequential_thinking_tools_server,"Guide your problem-solving process with dynamic, reflective sequential thinking and intelligent tool recommendations. Receive confidence-scored suggestions and rationales for the best tools to use at each step, helping you break down complex problems into manageable actions. Track progress, explore alternative approaches, and adapt your strategy with branching and revision support.",384,52,True,0,361
+server-google-news,A Model Context Protocol (MCP) server implementation that provides Google News search capabilities via SerpAPI integration.,123,16,True,0,19
+servicenow,,0,0,False,3,29
+sftp,,0,0,False,1,46
+sftp-ssh-mcp,MCP server exposing SSH and SFTP control for Linux and Windows systems via Model Context Protocol.,98,16,True,4,57
+shadcn-ui-mcp-server,A TypeScript implementation of a Model Context Protocol (MCP) server designed to help AI assistants interact with shadcn/ui components.,135,20,True,0,128
+shadcn-ui_component_reference_server,"Access comprehensive documentation and examples for shadcn/ui components. Retrieve detailed information, installation instructions, and usage examples to enhance your development experience. Streamline your workflow by leveraging structured data for efficient component integration.",282,33,True,0,1029
+shadcn_vue_mcp_server,"Shadcn-vue MCP Server is a powerful AI-driven tool that helps developers instantly create beautiful, modern UI components through natural language descriptions. It integrates the shadcn-vue component library and tailwindcss, seamlessly connects with mainstream IDEs, and provides a streamlined UI development workflow.",318,44,True,5,1040
+shakespeare-translator,The Shakespeare Translator MCP server transforms modern English into Shakespearean English.,91,11,True,0,10
+shazam,Shazam MCP Server is a backend service for song identification and music discovery.,83,13,True,2,132
+shazam-core,The Shazam Core MCP Server provides a comprehensive solution for audio recognition and music data retrieval.,108,16,True,0,139
+shell_command_mcp_2,,0,0,False,0,28
+sherlock_mcp_server,"A Model Context Protocol server that wraps the popular Sherlock OSINT (Open Source Intelligence) tool, enabling AI assistants to perform comprehensive username searches across 400+ social media platforms and websites. This server allows for automated digital footprint analysis, social media presence verification, and cybersecurity reconnaissance through Sherlock's proven username enumeration capabilities. Perfect for security researchers, digital investigators, and OSINT practitioners who want to integrate social media intelligence gathering into their AI-assisted workflows.",581,74,True,2,1748
+shipstation,,0,0,False,1,124
+shopify,,0,0,False,15,268
+shortcut_mcp_server,"Model Context Protocol (MCP) server that integrates Shortcut project management with AI like Cursor, Windsurf, and Claude Code, allowing direct access to Shortcut data via API token.",182,27,True,35,732
+similar-words,"The Similar Words MCP Server helps users find words similar to their input, useful for keyword generation, tagging, and exploring related concepts.",147,22,True,0,10
+similarweb12,The Similarweb12 MCP Server provides insights into web analytics and online market intelligence.,96,13,True,0,249
+simple-salvage-vin-check,The Simple Salvage Vin Check is a tool for determining the salvage status of a vehicle using its VIN.,101,19,True,0,217
+simple_mcp_server,"Provide a lightweight MCP server implementation to expose tools, resources, and prompts for LLM integration. Enable seamless interaction with external data and actions through the MCP standard. Facilitate rapid deployment with minimal setup using FastMCP framework.",265,36,True,1,1664
+siri_shortcuts_mcp_server,"Enables interaction with macOS Siri Shortcuts via the Model Context Protocol, allowing users to list, open, and run shortcuts dynamically with optional inputs.",159,23,True,3,261
+sitemcp,SiteMCP is a tool that fetches an entire site and uses it as a Model Context Protocol (MCP) Server.,99,19,True,0,29
+skincare,"Provide a specialized MCP server that integrates with skincare-related data and tools, enabling enhanced context and actions for LLM applications focused on skincare.",166,24,True,1,188
+skydeckai-code,"SkyDeckAI Code is an MCP server offering a suite of tools for AI-driven development workflows, enhancing AI's ability to assist in software development by providing access to local and remote resources.",202,33,True,0,316
+slack,,0,0,False,16,288
+slack-mcp-server,"The Slack MCP Server is a Model Context Protocol server designed for Slack Workspaces, supporting Stdio and SSE transports without requiring permissions or bot creation.",169,25,True,0,48
+slidespeak_mcp,,0,0,False,0,20
+slopwatch,,0,0,False,2,29
+smithery_mcp_server,"Implement a robust MCP server to seamlessly connect LLM applications with external data, tools, and prompts. Enable dynamic integration of real-world resources and actions to enhance AI capabilities. Facilitate standardized, secure communication between clients and servers for advanced context-aware AI workflows.",314,43,True,16,2089
+sms-mcp-server,A Model Context Protocol (MCP) server that enables Claude and other AI assistants to send SMS and MMS messages using Twilio.,124,21,True,0,19
+sms77io,"The sms77io MCP Server is a communication platform for sending SMS and voice messages, performing phone number lookups, and managing contacts and accounts.",155,23,True,0,280
+snowflake,,0,0,False,3,330
+software-planning-mcp,"A Model Context Protocol (MCP) server designed to facilitate software development planning through an interactive, structured approach.",135,17,True,0,245
+solana_client,"Connect to the Solana blockchain and access its data seamlessly. Retrieve account balances, transaction details, and blockchain information with ease. Enhance your applications by integrating real-time Solana data and functionalities.",234,31,True,0,2224
+soundcloud4,Soundcloud4 is a versatile MCP server designed to interact with Soundcloud's features.,86,13,True,0,67
+source_map_parser,,0,0,False,1,37
+sourcebot,"Fetch code context from multiple code hosts (GitHub, GitLab, Bitbucket, etc)",76,11,True,3,191
+sourcesyncai_mcp_2,,0,0,False,0,264
+sportscore1,SportScore1 is a comprehensive MCP server designed to provide real-time and detailed data across multiple sports.,113,17,True,0,384
+sportspage-feeds,"The Sportspage Feeds MCP server provides detailed team and schedule data, real-time scores, and betting odds for top US sports leagues.",135,22,True,0,65
+spotify,,0,0,False,14,337
+spotify23,Spotify23 is a powerful MCP server designed to access and manage a vast array of music and podcast data from Spotify.,117,21,True,0,238
+sqlite-explorer-fastmcp-mcp-server,"SQLite Explorer MCP Server provides safe, read-only access to SQLite databases using the FastMCP framework.",107,16,True,0,46
+square-mcp-server,The Square Model Context Protocol Server (Beta) allows AI assistants to interact with Square's connect API using the Model Context Protocol standard.,149,23,True,0,48
+ssh,,0,0,False,1,19
+ssh_server,Enable secure remote access and command execution through SSH using the Model Context Protocol. Manage SSH credentials effortlessly with a built-in SQLite database for data persistence. Experience a type-safe development environment with TypeScript support.,257,36,True,5,1708
+starcraft2-smartable,"The StarCraft2 Smartable MCP Server provides tools to enhance your StarCraft II experience with news, gameplay details, guides, and more.",137,20,True,0,971
+starknet_mcp_server,"A comprehensive Model Context Protocol (MCP) server for the Starknet blockchain. This server provides AI agents with the ability to interact with Starknet networks, query blockchain data, manage wallets, and interact with smart contracts.",238,34,True,25,1873
+status_observer,Monitor and query the operational status of major digital platforms in real-time. Get detailed status information for specific services and components with a simple query interface. Stay informed about platform health to quickly respond to service disruptions.,260,38,True,0,188
+steam_statistics,"Provide real-time player statistics for the top Steam games, enabling users to see current player counts and rankings. Access up-to-date data on the most popular Steam games to inform gaming decisions or analytics. Easily integrate Steam player stats into your applications via a simple API.",291,48,True,0,1798
+stepstone_job_listings_fetcher,Fetch dynamic job listings from Stepstone.de based on keywords and location parameters. Integrate seamlessly into autonomous agents or automation workflows using stdin/stdout communication.,189,25,True,0,2050
+stock-and-options-trading-data-provider,The Stock and Options Trading Data Provider is a cloud-based service offering real-time stock and options data for U.S. listed stocks and ETFs.,143,26,True,0,10
+stock-mcp-server,"A MCP server for real-time stock quotes, using Model Context Protocol (MCP).",76,13,True,1,37
+strava,,0,0,False,3,38
+strava_mcp_server,"Model Context Protocol server that provides language models with access to Strava API data, allowing them to query and analyze athlete activities from Strava.",158,24,True,2,41
+streaming-availability,The Streaming Availability MCP Server provides tools to discover the streaming availability of movies and series across various platforms and countries.,152,21,True,0,178
+stripe,,0,0,False,28,259
+structured-thinking,,0,0,False,4,74
+structured_argumentation_server,"Facilitate rigorous and balanced reasoning by enabling models to systematically develop, critique, and synthesize arguments using a formal dialectical framework. Enhance complex reasoning tasks by externalizing argumentation processes, tracking relationships, and visually representing argument structures. Improve model capabilities in ethical dilemmas, policy evaluation, and scientific hypothesis analysis through structured argumentation.",442,50,True,1,1864
+structured_workflow,,0,0,False,16,281
+sui-dev-mcp,A Sui blockchain MCP service for development,44,7,True,0,222
+supabase,,0,0,False,7,211
+supabase-mcp,Connect your Supabase projects to AI assistants using the Model Context Protocol (MCP) server.,94,14,True,0,668
+supabase-mcp-server,"Query MCP is an open-source MCP server that lets your IDE safely run SQL, manage schema changes, call the Supabase Management API, and use Auth Admin SDK — all with built-in safety controls.",190,34,True,0,395
+super_shell,Execute shell commands securely across multiple platforms with built-in whitelisting and approval mechanisms. Simplify command execution with automatic platform detection and comprehensive logging. Enhance your workflow by managing commands efficiently and safely.,264,33,True,9,2090
+superhero-search,Superhero Search MCP Server provides tools for querying and retrieving superhero data.,86,12,True,0,154
+superset_integration,Connect and control your Apache Superset instance programmatically with ease.,77,10,True,0,2155
+suricata_network_traffic_analysis_server,"Enable autonomous network traffic analysis by programmatically interacting with Suricata through a simple MCP interface. Retrieve Suricata version info, help output, and alerts from pcap files seamlessly integrated with AI coding tools. Enhance your security workflows with easy access to Suricata's powerful detection capabilities.",332,45,True,0,1298
+swagger_mcp_server,Parse Swagger/OpenAPI documents and generate TypeScript types and API client code. Integrate seamlessly with large language models to enhance your API development workflow.,172,24,True,12,2055
+tabnews_integration,Access and interact with TabNews API data seamlessly. Enhance your applications with real-time news updates and insights from TabNews. Simplify your development process with a structured integration that leverages the Model Context Protocol.,241,34,True,0,1953
+talktofigma,,0,0,False,24,293
+tank01-mlb-live-in-game-real-time-statistics,Tank01 MLB Live In-Game Real-Time Statistics MCP Server provides real-time MLB statistics and information for fantasy sports and sports betting applications.,157,24,True,0,144
+target1,Target1 is a powerful Multi-Channel Platform (MCP) server designed to enhance your retail and product management capabilities.,126,18,True,0,336
+task_master,"An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.",98,16,True,0,2134
+task_scheduler,"Schedule and manage automated tasks including shell commands, API calls, AI content generation, and desktop reminders with flexible cron-based timing. Track execution history and receive interactive notifications across platforms. Integrate seamlessly with AI assistants and MCP-compatible clients for enhanced automation workflows.",332,43,True,0,1952
+taskflow-mcp,"A task management Model Context Protocol (MCP) server that helps AI assistants break down user requests into manageable tasks with subtasks, dependencies, and notes. Enforces a structured workflow with user approval steps.",222,32,True,17,977
+taskmanager,"Model Context Protocol server for Task Management, allowing Claude Desktop (or any MCP client) to manage and execute tasks in a queue-based system.",147,24,True,0,2213
+taskqueue,,0,0,False,10,230
+tasty,"The Tasty MCP Server provides a comprehensive API to query data related to recipes, meal plans, ingredients, and more.",118,19,True,0,403
+tavily-mcp,The Tavily MCP server is a Model Context Protocol server that integrates with AI systems to provide real-time web search and data extraction capabilities.,154,25,True,4,622
+tavily_mcp,,0,0,False,0,10
+teamwork,,0,0,False,6,262
+telnyx,,0,0,False,4,91
+tencent_map,è¾è®¯å°å¾å®æ¹ MCP Server,29,9,True,15,939
+terminal,,0,0,False,5,160
+terminal_controller,"Execute terminal commands securely and manage your file system through a standardized interface. Navigate directories, run commands, and track command history effortlessly. Enhance your LLM's capabilities with powerful terminal interactions.",241,31,True,10,1801
+terraform-mcp-server,The Terraform MCP Server is a Model Context Protocol server that integrates with Terraform Registry APIs for advanced automation in Infrastructure as Code development.,167,24,True,0,211
+test_server,Integrate your applications with external data and tools seamlessly. Enhance your workflows by leveraging real-world data and executing actions through a standardized interface. Experience the power of dynamic context integration with ease.,240,33,True,6,2119
+text2image,Transform text prompts into stunning images effortlessly. Leverage advanced AI capabilities to create visuals that match your creative vision. Enhance your projects with unique imagery generated from your descriptions.,218,29,True,0,363
+text_editor_mcp_server,"Enable seamless text file management through a standardized API. View, edit, and create text files effortlessly, mimicking the functionality of Claude's built-in text editor. Enhance your applications with powerful file operations and directory support.",253,36,True,0,1645
+textin_mcp,"TextIn.com å®æ¹OCR MCP Serverï¼
+æ¯æå¿«éè¯å«ææ¡£ä¸­çocræå­ï¼è½¬æ¢ææ¡£ä¸ºmarkdownï¼æºè½è¯å«ææ¡£ä¸­çå³é®ä¿¡æ¯ã",142,39,True,1,162
+tfmcp,"tfmcp is a command-line tool that facilitates interaction with Terraform using the Model Context Protocol (MCP), enabling LLMs to manage Terraform environments.",160,23,True,0,182
+the-cocktail-db,"The Cocktail DB MCP Server is a comprehensive resource for cocktail and alcohol data, offering tools for exploring and retrieving information about various cocktails and ingredients.",182,26,True,0,1329
+the_verge_news_server,Fetch and search news articles from The Verge's RSS feed.,57,11,True,0,668
+therundown,"TheRundown MCP Server provides real-time sports data, including odds, scores, schedules, and stats from major sportsbooks.",122,17,True,0,279
+think_mcp_server,"Enhance your AI's reasoning capabilities with the 'think' tool, allowing it to pause and reflect during complex problem-solving. This server improves decision-making consistency and policy adherence, making it ideal for multi-step tasks. Leverage structured thinking to achieve better outcomes in your AI interactions.",318,47,True,1,523
+think_tank,"MCP Think Tank is a powerful Model Context Protocol (MCP) server designed to enhance the capabilities of AI assistants like Cursor and Claude. It provides a structured environment for enhanced reasoning, persistent memory, and responsible tool usage. Key capabilities include advanced Sequential Thinking & Chained Reasoning, a robust Knowledge Graph Memory system with versioning, and intelligent Tool Orchestration with Call-Limit Safeguards. This platform empowers AI to tackle complex problems through structured analysis, maintain knowledge across sessions, and utilize external resources like web search, all while adhering to configurable usage limits.",659,90,True,0,2146
+think_tool,Record and retrieve your reasoning processes seamlessly. Enhance your LLM's capabilities by capturing thoughts and analyzing them for better decision-making. Clear your thought history effortlessly to maintain focus on current tasks.,233,33,True,0,898
+think_tool_server,Enhance Claude's reasoning capabilities by providing a structured thinking space for complex problem-solving. Utilize thought history and analysis to improve performance in tasks requiring detailed reasoning. Start fresh with the clean slate option to clear past thoughts and focus on new challenges.,300,44,True,0,2129
+thinkific,,0,0,False,3,39
+tianji-thinking-models,"""Tianji"" is a powerful thinking model MCP server that integrates hundreds of thinking models, frameworks, and methodologies to help users think more systematically and comprehensively about problems. Through the MCP (Model Context Protocol) interface, AI assistants can access these thinking tools and seamlessly apply structured thinking methods to conversations. The name ""Tianji"" originates from the ancient Chinese saying ""Heaven's secrets must not be revealed,"" implying that it helps users uncover deeper patterns of thinking and wisdom.",543,77,True,0,520
+tigertest,,0,0,False,0,256
+tiktok-mcp,The TikTok MCP integrates TikTok access into Claude AI and other apps via TikNeuron.,84,14,True,2,20
+time,"A Model Context Protocol server that provides time and timezone conversion capabilities. This server enables LLMs to get current time information and perform timezone conversions using IANA timezone names, with automatic system timezone detection.",247,34,True,2,55
+time_mcp_server,"Empower your LLMs with time awareness capabilities. Access current time, convert between timezones, and get timestamps effortlessly. Enhance your applications with precise time-related functionalities. usage: `npx time-mcp`",223,29,True,6,1970
+tinybird_mcp_server,An MCP server to interact with a Tinybird Workspace from any MCP client.,72,13,True,0,197
+todoist,,0,0,False,23,267
+todoist-mcp,Connect this Model Context Protocol server to your LLM to interact with Todoist.,80,13,True,0,368
+todoist_mcp_server,"An MCP server that integrates Claude with Todoist, enabling natural language task management including creating, updating, completing, and deleting tasks.",154,20,True,5,133
+toggl,,0,0,False,5,82
+tongyi_wanx_mcp_server,,0,0,False,0,38
+travel-advisor,"The Travel Advisor MCP Server offers a comprehensive API for accessing real-time travel-related data, similar to TripAdvisor.",125,19,True,0,266
+trello,,0,0,False,19,296
+trends_hub,"MCP server that aggregates hot trends and rankings from various Chinese websites and platforms including Weibo, Zhihu, Bilibili, and more.",138,20,True,19,588
+tripo_mcp_server,"VAST-AI-Research Provides an interface between AI assistants and Tripo AI via Model Context Protocol, enabling generation of 3D assets from natural language and importing them to Blender.",187,29,True,14,633
+trivia-by-api-ninjas,Trivia by API-Ninjas MCP Server provides endless trivia questions and answers across various topics.,100,15,True,0,10
+trueway-geocoding,The TrueWay Geocoding MCP Server provides tools for forward and reverse geocoding with global coverage and multi-language support.,130,19,True,0,19
+trueway-matrix,TrueWay Matrix MCP Server provides precise durations and distances between origins and destinations using TrueWay Directions.,125,16,True,0,10
+tusclasesparticulares_automation_server,"Automate tusclasesparticulares.com workflows including login, messaging, lead management, profile editing, and publication creation. Streamline daily tasks such as purchasing leads, sending messages, and managing teaching advertisements with secure session handling and debugging support. Enhance productivity with pre-configured message templates and robust error handling.",374,45,True,0,2224
+twilio,,0,0,False,13,162
+twilio_manager_mcp,"Twilio Manager MCP is a Model Context Protocol implementation for managing Twilio resources, providing tools for managing Twilio subaccounts, phone numbers, and regulatory bundles through a standardized MCP interface.",217,29,True,0,20
+twitter-api45,"The Twitter-API45 MCP server provides tools to interact with Twitter's unofficial API, offering endpoints for user, tweet, and community data retrieval.",152,23,True,0,386
+twitter135,The twitter135 MCP server provides a comprehensive suite of tools for accessing both public and private data from Twitter.,122,19,True,0,228
+twitter154,"The twitter154 MCP Server, known as 'The Old Bird,' provides robust access to a wide range of Twitter data, enabling users to effortlessly obtain tweet details, user followers, followings, post engagements, and more.",216,33,True,0,322
+twitter241,"The Twitter241 MCP Server provides a comprehensive suite of tools for accessing and interacting with Twitter data, enabling developers to build robust applications.",164,23,True,0,270
+twitter_241,Aigeon AI Twitter 241 is a Python-based server application designed to interact with Twitter data through a series of API endpoints.,132,22,True,0,191
+two_truths_and_a_twist,"Engage in a fun trivia game where you identify the false statement among two truths. Experience interactive gameplay powered by AI, making each round unique and entertaining. Connect your MCP-compatible LLM to enjoy a seamless gaming experience.",245,38,True,4,922
+typeform,,0,0,False,11,247
+u-s-a-sales-taxes-per-zip-code,The U.S.A Sales Taxes per Zip Code MCP Server provides detailed sales tax information based on ZIP codes across the United States.,130,24,True,0,19
+ubob_pro_mcp_server,"UBOB Pro MCP Server는 유일한 활용할 수 있는 파이프 기능을 갖춘 본격적인 방식입니다. 이는 Claude 스크립팅 엔진, Cursor AI, 그리고 유일한 ChatGPT 스크립팅 엔진과 같은 AI에 의해 이루어지는 일체의 시스템을 효율적으로 구성합니다.",149,32,True,14,2188
+ultimatecoder,"Transform your local machine into a powerful code command center. Automate file handling, run terminal commands, and leverage AI to enhance your development workflows—all securely and instantly, without cloud latency. Perfect for developers and automation architects looking to streamline their processes.",305,42,True,23,2117
+uml_diagram_generation_tool,Generate various types of UML diagrams effortlessly using natural language or PlantUML code. Share and view diagrams easily with accessible URLs and local file paths. Integrate seamlessly with MCP-compatible clients for enhanced functionality.,243,34,True,0,1635
+united_states_weather,"Provide real-time and forecast weather information for locations in the United States using natural language queries. Access current conditions, multi-day and hourly forecasts, weather alerts, and nearby weather stations without requiring an API key.",250,36,True,0,1235
+universities-and-colleges,"The Universities and Colleges MCP server provides tools to access information about universities and colleges globally, with a focus on US institutions.",152,22,True,0,19
+unogs,The uNoGS MCP Server provides a comprehensive solution for searching and retrieving Netflix catalog data across all countries where Netflix operates.,149,21,True,0,205
+unogsng,uNoGSNG MCP Server is a comprehensive tool for accessing and analyzing Netflix's global catalog.,96,15,True,0,224
+unreal_engine_plugin,"Control Unreal Engine with AI tools to enhance your game development workflow. Integrate external AI systems to manipulate the Unreal environment programmatically, enabling powerful scene manipulation and automation. Streamline your development process and unleash creativity with AI-driven commands.",300,39,True,0,1770
+uphere-space1,"The uphere-space1 MCP server provides real-time tracking and predictions of thousands of satellites, offering valuable insights into the positions and movements of objects in orbit.",181,27,True,0,880
+us-real-estate,The US Real Estate MCP Server is a comprehensive tool for accessing real estate data and insights across the United States.,123,21,True,0,238
+us-weather-by-zip-code,The US Weather By Zip Code MCP server provides real-time weather information for cities across the United States using their zip codes.,135,23,True,0,19
+utelly,"The Utelly MCP Server is a platform for aggregating metadata feeds from various VOD services, providing universal search and discovery for Movies, Series, and TV Shows.",168,26,True,0,19
+uvl-analyzer,"The UVL Analyzer MCP is a Model Context Protocol (MCP) server designed to analyze feature models written in the Universal Variability Language (UVL). It provides a variety of tools to process and extract insights from feature models, such as identifying atomic sets, calculating average branching factors, and more.",315,48,True,0,192
+vantage-mcp-server,The Vantage MCP Server is an open-source tool that allows users to interact with cloud cost data using natural language through AI assistants and MCP clients.,158,27,True,0,170
+vectara_mcp_server,,0,0,False,1,27
+velt_analytics_server,"Provide AI assistants and MCP clients with detailed analytics data about organizations, users, documents, features, attachments, and events from the Velt platform. Enable comprehensive insights into activity metrics, user engagement, document collaboration, feature usage, attachment storage, and event tracking with flexible filtering and pagination. Empower data-driven decision making through easy integration with Velt's analytics API.",439,57,True,6,1840
+vertex-ai-mcp-server,"This project implements a Model Context Protocol (MCP) server that provides a comprehensive suite of tools for interacting with Google Cloud's Vertex AI Gemini models, focusing on coding assistance and general query answering.",226,34,True,0,1365
+vibe_marketing_mcp_hyperfeed_ai,"An MCP server designed for AI-powered marketing and social media content creation. This service provides tools, templates, and frameworks to help create engaging content across top social media platforms.",204,30,True,0,2224
+vin-decoder-1,"vin-decoder-1 is a Multi-Channel Processing (MCP) server designed to decode Vehicle Identification Numbers (VIN) across North America, Asia, and Europe.",152,23,True,0,134
+vin-vehicle-identification-number-lookup,The VIN (Vehicle Identification Number) Lookup MCP server provides a comprehensive solution for decoding and retrieving detailed information about vehicles using their unique VINs.,180,24,True,0,19
+visual-crossing-weather,"The Visual Crossing Weather MCP Server provides access to global historical and forecast weather data, offering a comprehensive solution for weather data needs.",160,23,True,0,10
+visual_reasoning_server,"Enable language models to perform complex visual and spatial reasoning by creating, manipulating, and iterating on diagrammatic representations such as graphs, flowcharts, and concept maps. Enhance problem-solving capabilities by integrating visual thinking with verbal insights, supporting multi-modal outputs including ASCII art and SVG. Facilitate iterative refinement and pattern recognition through a flexible visual element manipulation system.",450,58,True,1,362
+visualization_charts_server,"A Model Context Protocol server for generating charts using AntV, This is a TypeScript-based MCP server that provides chart generation capabilities.",148,22,True,0,2224
+vizro-mcp,"MCP server to help with chat and dashboard creation. 
+
+â One consistent framework for charts and dashboards with one common design language.
+â Validated config output that is readable and easy to alter or maintain. 
+â Live preview of the dashboard to iterate the design until the dashboard is perfect. 
+â Use of local or remote datasets simply by providing a path or URL.",379,64,True,6,658
+vrchat_mcp_server,"Model Context Protocol server that allows AI assistants to interact with the VRChat API, enabling retrieval of user information, friends lists, and other VRChat data through a standardized interface.",199,29,True,18,1453
+vtex-commerce-mcp,"VTEX MCP Server serves as a wrapper for VTEX Commerce APIs, enabling e-commerce analytics for store owners. It facilitates various business intelligence tasks using an LLM client, such as Claude Desktop.",203,32,True,0,413
+waboxapp,,0,0,False,4,170
+walk-score,"The Walk Score MCP server provides Walk Score, Transit Score, and Bike Score for any location, enhancing applications with location-based scoring.",146,22,True,1,19
+wallet-mcp,Seamlessly connect your plugin wallet to an LLMâno private key setup required. Developed by TokenPocket.,106,16,True,6,99
+wapulse_whatsapp_mcp_server,"Provide an MCP server interface for the WaPulse WhatsApp Web API, enabling integration and interaction with WhatsApp Web through the Model Context Protocol. Facilitate seamless communication and automation for clients using MCP-compatible tools and resources.",259,36,True,25,2224
+watchmode,Watchmode MCP Server is a tool for accessing streaming availability data across various OTT platforms.,102,15,True,0,276
+watercrawl-mcp,,0,0,False,4,73
+wcgw,"wcgw is an MCP server with tightly integrated shell and code editing tools, designed to empower chat applications like Claude to code, build, and run on your local machine.",172,29,True,0,95
+weather,The Weather MCP Server provides comprehensive weather data and forecasts for real-time integration into applications.,117,16,True,0,77
+weather-by-api-ninjas,Weather by API-Ninjas MCP Server provides access to the latest weather information for any city or geographic location worldwide.,129,20,True,0,10
+weather-mcp-server,A lightweight Model Context Protocol (MCP) server that enables AI assistants like Claude to retrieve and interpret real-time weather data.,138,21,True,0,73
+weather_api_server,Provide real-time weather data and forecasts through a simple API interface. Enable applications to retrieve accurate and up-to-date weather information effortlessly. Enhance user experience by integrating reliable weather insights into your services.,251,35,True,1,195
+weather_forecast_server,"Provide detailed weather information based on coordinates or city names using OpenWeatherMap data. Retrieve temperature, wind, humidity, cloudiness, sunrise/sunset times, and precipitation details with Turkish descriptions. Enable easy integration for weather forecasting in your applications.",293,36,True,1,190
+weather_forecast_server_with_ai_assistant,Provide detailed and user-friendly weather information based on coordinates or city names. Interact naturally with an AI assistant that understands various input formats and offers personalized advice. Enhance your applications with real-time weather data and smart conversational capabilities.,294,40,True,0,664
+weather_information_server,Provide real-time weather data and forecasts to enhance your applications with accurate meteorological information. Enable seamless integration of weather insights for better decision-making and user experience. Access comprehensive weather details through a standardized protocol interface.,291,37,True,0,2091
+weather_mcp_server,Retrieve real-time weather information effortlessly for any city. Get accurate weather updates using a simple command or API call without needing an API key. Enhance your applications with reliable weather data from the Open-Meteo API.,235,37,True,2,360
+weather_query_server,Provide real-time weather information through a standardized interface. Enable applications to query weather data seamlessly using MCP. Simplify integration of weather data into your workflows and agents.,204,28,True,0,192
+weatherapi-com,WeatherAPI.com MCP Server provides tools for accessing weather and geolocation data.,84,12,True,0,1205
+weatherbit_io,,0,0,False,3,37
+weavely,"An MCP service for generating smart forms and surveys using natural language prompts via the Weavely API, returning a live editor link for immediate customization.",163,25,True,1,10
+webdev_mcp,,0,0,False,2,201
+webflow,,0,0,False,11,126
+websearch,,0,0,False,1,28
+website-downloader,"The Website Downloader MCP Server is designed to download entire websites using wget, preserving the website structure and converting links for local use.",154,23,True,0,10
+weibo_hot_search_service,Provide real-time access to the top 10 trending topics on Weibo without requiring user authentication. Easily integrate trending data into AI assistants supporting MCP protocol for enhanced social media insights. Analyze and explore popular topics effortlessly within your AI workflows.,286,41,True,0,190
+whatsapp_mcp_-_qr_only,"WhatsApp MCP Server is a fully local Model Context Protocol bridge that lets you tap into your WhatsApp messages, contacts and media from any LLM (e.g., Claude or Cursor) without ever sending your data to the cloud. Built with Go and Python, it provides simple commands for searching contacts, sending messages or files, browsing history and downloading media—all while keeping your conversations private and on-device. Integrate in minutes and start automating or querying your chat history with familiar Python/Go tooling.",524,84,True,0,2085
+where_s_my_train_mta_guide,"Real-time NYC subway intel at your fingertips: stations, arrivals, service alerts, and route planning.",102,15,True,0,2044
+whodis_domain_availability_server,Check the availability of domain names using WHOIS lookups integrated as an MCP tool.,85,14,True,0,362
+whois-lookup,The Whois Lookup MCP server provides tools to access and retrieve domain registration and DNS information in real-time.,119,19,True,0,602
+wikipedia_information_server,"Provide real-time access to Wikipedia content to enhance AI assistants with accurate and up-to-date factual information. Enable LLMs to search articles, retrieve full content, summaries, sections, links, and related topics from Wikipedia in multiple languages. Facilitate grounded and reliable responses by integrating Wikipedia data seamlessly.",345,48,True,0,1926
+windows_cli_mcp_server,"Model Context Protocol server that provides secure command-line access to Windows systems, allowing MCP clients like Claude Desktop to safely execute commands in PowerShell, CMD, and Git Bash shells with configurable controls.",226,33,True,7,190
+windows_command_line_mcp_server,"Enable AI models to interact with Windows command-line functionality securely and efficiently. Execute commands, create projects, and retrieve system information while maintaining strict security protocols.",206,26,True,7,1236
+wiremcp,WireMCP is a Model Context Protocol server that enhances Large Language Models with real-time network traffic analysis capabilities using tools built on Wireshark's `tshark`.,174,26,True,0,85
+woocommerce,,0,0,False,8,594
+wopal_mcp-server-hotnews,Model Context Protocol server that provides real-time hot trending topics from major Chinese social platforms and news sites.,125,19,True,0,66
+wordsapi,The `wordsapi` MCP server is a comprehensive tool for retrieving detailed information about English words.,106,15,True,0,273
+worldwide-restaurants,The Worldwide Restaurants MCP Server is a comprehensive platform for accessing global restaurant data.,102,14,True,0,74
+wot-web-risk-and-safe-browsing,The WOT Web Risk and Safe Browsing MCP Server provides a comprehensive solution for assessing the reputation and risk profiles of domains or IP addresses.,154,25,True,0,133
+wrike,,0,0,False,2,28
+xcode-instruments-mcp-server,,0,0,False,0,524
+xcode-simctl,,0,0,False,0,239
+xcodebuild_mcp_server,"Provide AI agents with streamlined and standardized tools to manage Xcode projects, simulators, and app utilities programmatically. Enable autonomous building, testing, and deployment workflows for iOS and macOS development. Simplify integration of Xcode operations into AI-driven development environments for efficient and error-reduced project management.",357,46,True,53,2136
+xcodemcp,"MCP server for Xcode build automation and log parsing that opens Xcode projects, triggers builds directly in Xcode, and parses build logs to extract errors and warnings.",169,27,True,21,576
+xero_mcp_server,"XeroAPI Model Context Protocol server implementation providing standardized access to Xero's accounting and business features, enabling operations like contact management, invoice creation, and chart of accounts management through MCP.",235,30,True,50,1337
+yahoo-finance,"The Yahoo-Finance MCP Server provides live financial data and features from Yahoo Finance, ensuring data is synced with the official site.",138,22,True,0,1404
+yahoo-finance-mcp,This is a Model Context Protocol (MCP) server that provides comprehensive financial data from Yahoo Finance.,108,16,True,0,390
+yahoo-finance1,Yahoo-Finance1 is an mcp server designed to provide live public data and features from the Yahoo Finance website.,113,19,True,0,38
+yahoo-finance15,"The Yahoo-Finance15 MCP Server provides tools for accessing financial data, ideal for developers building trading platforms or integrating financial information into applications.",179,23,True,0,335
+yapi_mcp,,0,0,False,4,82
+yargi-mcp,Yargı MCP is a Model Context Protocol server designed to facilitate access to various Turkish legal resources.,110,17,True,0,278
+ydb_mcp,Model Context Protocol server for YDB databases that enables AI-powered database operations and natural language interactions with YDB instances from any LLM that supports MCP.,176,26,True,7,679
+yelp-business,The Yelp-Business MCP is a platform designed to enhance interactions between businesses and customers through various communication tools.,138,19,True,2,85
+yelp-business-api,The Yelp Business API MCP Server provides updated business leads from Yelp with features like IP rotation and concurrent requests.,130,20,True,0,69
+ygo_chinese_card_database_-_ygocdb_com,Provide fast and easy access to Chinese Yu-Gi-Oh! card information and images through keyword search and ID queries. Integrate seamlessly with your applications to retrieve detailed card data and visuals. Support both stdio and Streamable HTTP modes for flexible deployment.,274,42,True,0,1803
+yokatlas_mcp_server,Provide access to Turkish higher education data through a standardized protocol.,80,11,True,3,798
+yotpo,The Yotpo MCP Server is designed to enhance e-commerce platforms by integrating with Yotpo's social reviews service.,116,19,True,0,10
+youtube,,0,0,False,1,10
+youtube-search-and-download,"The Youtube Search and Download MCP Server provides comprehensive access to YouTube data, enabling searches, detailed information retrieval, and content downloads.",163,21,True,0,211
+youtube-v31,The Youtube-v31 MCP Server provides seamless access to YouTube API v3 functionalities without requiring an API key.,115,18,True,0,318
+youtube_transcript,Retrieve transcripts of YouTube videos.,39,5,True,0,1745
+yt-dlp_video_and_audio_downloader,"Enable LLMs to download video and audio content from popular platforms like YouTube, Facebook, and TikTok with resolution and subtitle options. Provide subtitle downloads in multiple languages and clean transcript extraction for enhanced content accessibility. Ensure privacy-focused direct downloads without tracking, seamlessly integrating with MCP-compatible LLMs.",367,48,True,0,1835
+zappos1,"Zappos1 MCP Server offers tools for accessing Zappos platform data, facilitating seamless integration into applications.",120,15,True,0,162
+zen-mcp-server,"Zen MCP Server is a Model Context Protocol server that orchestrates multiple AI models for enhanced code analysis, problem-solving, and collaborative development.",162,23,True,0,165
+zen_mcp_server,"BeehiveInnovations - - Model Context Protocol server that gives Claude access to multiple AI models (Gemini, OpenAI, OpenRouter) for enhanced code analysis, problem-solving, and collaborative development through AI orchestration with conversations that continue across tasks.",275,34,True,8,369
+zendesk,,0,0,False,11,316
+zenserp,Zenserp is a powerful MCP server designed to provide real-time access to search engine results.,95,16,True,0,28
+zillow-com1,Zillow-com1 MCP Server provides tools for accessing real-time real estate data in the US and Canada.,100,18,True,0,307
+zillow-working-api,The Aigeon AI Zillow Working API is a Python-based server application designed to interact with Zillow's property data.,119,20,True,0,284
+zillow56,Zillow56 MCP Server provides tools to access and explore real estate data in the US and Canada.,95,17,True,0,393
+zoom,,0,0,False,17,325
+zoom_mcp_server_2,,0,0,False,0,267
+zotero_mcp_server,"This server allows users to interact with their Zotero library through the Model Context Protocol, providing for searching items, retrieving metadata, and accessing full text using natural language queries.",206,29,True,3,254

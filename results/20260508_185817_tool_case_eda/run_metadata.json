@@ -1,0 +1,267 @@
+{
+  "run_id": "20260508_185817_tool_case_eda",
+  "generated_at": "2026-05-08T19:12:06.280308+00:00",
+  "data_dir": "/Users/mpineroj/Developer/Research/mcp-tools/final-experiment/data/generated",
+  "tool_library_file": "/Users/mpineroj/Developer/Research/mcp-tools/final-experiment/data/generated/canonical_tool_library.json",
+  "tool_metadata_file": "/Users/mpineroj/Developer/Research/mcp-tools/final-experiment/data/generated/tool_metadata.json",
+  "bm25_query_file": "/Users/mpineroj/Developer/Research/mcp-tools/final-experiment/data/generated/bm25_queries.jsonl",
+  "results_dir": "/Users/mpineroj/Developer/Research/mcp-tools/final-experiment/results/20260508_185817_tool_case_eda",
+  "case_sample_limit_per_file": null,
+  "corpus_summary": {
+    "server_count": 1088,
+    "tool_count": 10643,
+    "deduplicated_by": "tool_name",
+    "raw_tool_entry_count": 542061,
+    "raw_duplicate_tool_entry_count": 531418,
+    "unique_tool_names": 10643,
+    "duplicate_tool_name_count": 0,
+    "servers_with_no_tools": 516,
+    "servers_without_description": 249,
+    "tools_without_description": 28,
+    "tools_with_parameters": 9494,
+    "tools_with_param_descriptions": 9494,
+    "tools_with_namespace_prefix": 10197,
+    "tools_with_action_verb": 6441,
+    "tool_description_chars": {
+      "0.0": 0.0,
+      "0.25": 39.0,
+      "0.5": 72.0,
+      "0.75": 174.0,
+      "0.9": 403.8000000000011,
+      "0.95": 736.0,
+      "0.99": 1834.7599999999984,
+      "1.0": 10476.0
+    },
+    "tool_description_words": {
+      "0.0": 0.0,
+      "0.25": 7.0,
+      "0.5": 11.0,
+      "0.75": 26.0,
+      "0.9": 59.0,
+      "0.95": 100.0,
+      "0.99": 254.0,
+      "1.0": 1823.0
+    },
+    "tool_document_words": {
+      "0.0": 3.0,
+      "0.25": 40.0,
+      "0.5": 61.0,
+      "0.75": 95.0,
+      "0.9": 161.0,
+      "0.95": 235.89999999999964,
+      "0.99": 525.0,
+      "1.0": 1841.0
+    },
+    "keyword_density": {
+      "0.0": 0.0,
+      "0.25": 0.07523584905660377,
+      "0.5": 0.2,
+      "0.75": 0.4,
+      "0.9": 0.6666666666666666,
+      "0.95": 0.75,
+      "0.99": 1.0,
+      "1.0": 1.0
+    },
+    "param_description_coverage": {
+      "0.0": 0.0,
+      "0.25": 1.0,
+      "0.5": 1.0,
+      "0.75": 1.0,
+      "0.9": 1.0,
+      "0.95": 1.0,
+      "0.99": 1.0,
+      "1.0": 1.0
+    },
+    "tools_per_server": {
+      "0.0": 0.0,
+      "0.25": 0.0,
+      "0.5": 1.0,
+      "0.75": 6.0,
+      "0.9": 19.0,
+      "0.95": 38.0,
+      "0.99": 150.76999999999657,
+      "1.0": 785.0
+    },
+    "raw_tools_per_server": {
+      "0.0": 10.0,
+      "0.25": 61.25,
+      "0.5": 214.0,
+      "0.75": 525.0,
+      "0.9": 1805.7000000000007,
+      "0.95": 2126.5499999999993,
+      "0.99": 2224.0,
+      "1.0": 3664.0
+    },
+    "params_per_tool": {
+      "0.0": 0.0,
+      "0.25": 1.0,
+      "0.5": 2.0,
+      "0.75": 4.0,
+      "0.9": 7.0,
+      "0.95": 10.0,
+      "0.99": 19.0,
+      "1.0": 97.0
+    }
+  },
+  "case_summary": {
+    "cases_scanned": 3000,
+    "case_selection_file": "/Users/mpineroj/Developer/Research/mcp-tools/final-experiment/data/generated/bm25_queries.jsonl",
+    "bm25_cases_listed": 3000,
+    "bm25_cases_found": 3000,
+    "bm25_cases_missing_from_case_files": 0,
+    "case_sample_limit_per_file": null,
+    "unique_case_ids": 3000,
+    "unique_queries": 2665,
+    "unique_targets": 1537,
+    "unique_target_servers": 557,
+    "query_words": {
+      "0.0": 6.0,
+      "0.25": 27.0,
+      "0.5": 36.0,
+      "0.75": 45.0,
+      "0.9": 56.0,
+      "0.95": 66.0,
+      "0.99": 98.00999999999976,
+      "1.0": 223.0
+    },
+    "bm25_query_words": {
+      "0.0": 1.0,
+      "0.25": 10.0,
+      "0.5": 13.0,
+      "0.75": 16.0,
+      "0.9": 22.0,
+      "0.95": 72.04999999999973,
+      "0.99": 80.0,
+      "1.0": 88.0
+    },
+    "query_bm25_token_jaccard": {
+      "0.0": 0.0,
+      "0.25": 0.1388888888888889,
+      "0.5": 0.1956521739130435,
+      "0.75": 0.2608695652173913,
+      "0.9": 0.3333333333333333,
+      "0.95": 0.38640029325513175,
+      "0.99": 0.4784782608695601,
+      "1.0": 0.6666666666666666
+    },
+    "distractors_per_case": {
+      "0.0": 50.0,
+      "0.25": 250.0,
+      "0.5": 1000.0,
+      "0.75": 5000.0,
+      "0.9": 10000.0,
+      "0.95": 10000.0,
+      "0.99": 10000.0,
+      "1.0": 10000.0
+    },
+    "same_server_distractors_per_case": {
+      "0.0": 6.0,
+      "0.25": 6.0,
+      "0.5": 6.0,
+      "0.75": 6.0,
+      "0.9": 6.0,
+      "0.95": 6.0,
+      "0.99": 6.0,
+      "1.0": 6.0
+    },
+    "same_server_distractor_ratio": {
+      "0.0": 0.0006,
+      "0.25": 0.0012,
+      "0.5": 0.006,
+      "0.75": 0.024,
+      "0.9": 0.12,
+      "0.95": 0.12,
+      "0.99": 0.12,
+      "1.0": 0.12
+    },
+    "max_distractor_token_jaccard": {
+      "0.0": 0.041916167664670656,
+      "0.25": 0.2803658536585366,
+      "0.5": 0.6076254826254825,
+      "0.75": 1.0,
+      "0.9": 1.0,
+      "0.95": 1.0,
+      "0.99": 1.0,
+      "1.0": 1.0
+    },
+    "mean_distractor_token_jaccard": {
+      "0.0": 0.003353795052194304,
+      "0.25": 0.07361481316100714,
+      "0.5": 0.09075054131282988,
+      "0.75": 0.1155734480740369,
+      "0.9": 0.14794389666804494,
+      "0.95": 0.15944078282557733,
+      "0.99": 0.17138068047886215,
+      "1.0": 0.20088853022914496
+    },
+    "target_metadata_missing_cases": 0
+  },
+  "query_summary": {
+    "queries_scanned": 3000,
+    "unique_raw_queries": 2665,
+    "unique_generated_bm25_queries": 2994,
+    "missing_generated_bm25_queries": 0,
+    "raw_query_words": {
+      "0.0": 6.0,
+      "0.25": 27.0,
+      "0.5": 36.0,
+      "0.75": 45.0,
+      "0.9": 56.0,
+      "0.95": 66.0,
+      "0.99": 98.00999999999976,
+      "1.0": 223.0
+    },
+    "generated_bm25_query_words": {
+      "0.0": 1.0,
+      "0.25": 10.0,
+      "0.5": 13.0,
+      "0.75": 16.0,
+      "0.9": 22.0,
+      "0.95": 72.04999999999973,
+      "0.99": 80.0,
+      "1.0": 88.0
+    },
+    "bm25_to_raw_word_ratio": {
+      "0.0": 0.010752688172043012,
+      "0.25": 0.2909090909090909,
+      "0.5": 0.3788443616029823,
+      "0.75": 0.52,
+      "0.9": 0.7857142857142857,
+      "0.95": 1.7186366479049366,
+      "0.99": 2.893128571428565,
+      "1.0": 8.88888888888889
+    },
+    "token_overlap_count": {
+      "0.0": 0.0,
+      "0.25": 5.0,
+      "0.5": 7.0,
+      "0.75": 10.0,
+      "0.9": 12.0,
+      "0.95": 14.0,
+      "0.99": 18.0,
+      "1.0": 25.0
+    },
+    "token_jaccard": {
+      "0.0": 0.0,
+      "0.25": 0.1388888888888889,
+      "0.5": 0.1956521739130435,
+      "0.75": 0.2608695652173913,
+      "0.9": 0.3333333333333333,
+      "0.95": 0.38640029325513175,
+      "0.99": 0.4784782608695601,
+      "1.0": 0.6666666666666666
+    }
+  },
+  "mechanical_checks": {
+    "duplicate_tool_keys": 0,
+    "raw_tool_entries": 542061,
+    "deduplicated_tool_entries": 10643,
+    "duplicate_case_ids": 0,
+    "bm25_cases_missing_from_case_files": 0,
+    "case_ids_not_listed_in_bm25_queries": 0,
+    "cases_where_metadata_distractor_count_differs": 0,
+    "cases_where_metadata_same_server_differs": 0,
+    "cases_with_missing_target_metadata": 0,
+    "cases_with_any_missing_distractor_metadata": 0
+  }
+}
