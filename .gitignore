@@ -1,0 +1,12 @@
+.DS_Store
+mcp-optimizer/
+
+# Generated experiment outputs
+results/
+
+# Python/local build artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
