@@ -1,94 +1,96 @@
-# Final Tool Retrieval Experiment
+# MCP Tool Metadata Retrieval
 
-This directory separates the production notebook into:
+This is the working repo for *Characterizing Retrieval-Aware Tool Search in
+Agentic Systems: An Empirical Study of MCP Tool Metadata*.
 
-- `notebooks/local_retrieval_strategies.ipynb`: local BM25, embedding, RRF, and interpolation retrieval only.
-- `notebooks/anthropic_tool_search_eval.ipynb`: Anthropic native tool-search evaluation only.
-- `scripts/build_tool_library_dataset.py`: builds the canonical tool library and train/val/test retrieval cases from MCP-Flow.
+The experiment is about a fairly simple bottleneck: once an agent has access to
+thousands of MCP tools, can it retrieve the right one from metadata alone? Each
+case starts with a user instruction, a known target tool, and a pool of
+distractors. The retriever gets the query and the tool metadata; success means
+the target shows up near the top.
 
-Each notebook creates a timestamped subdirectory under `results/` for its outputs.
+The code here builds those pools from MCP-Flow, runs several local retrieval
+baselines, and compares them with Anthropic's native Tool Search where the pool
+sizes overlap. The later notebooks join the retrieval results back to metadata
+features so the paper can ask not just which method wins, but what makes a tool
+easy or hard to find.
 
-## Build Data Artifacts
+The main run uses deterministic server-level splits and distractor pools from
+50 to 10,000 distractors. Local strategies include BM25, dense embeddings,
+reciprocal-rank fusion, and BM25/embedding interpolation. The Anthropic runs
+cover the native regex and BM25 tool-search backends.
 
-From this directory:
+## What's Here
+
+- `scripts/build_tool_library_dataset.py` is the main build script for the
+  canonical tool library, train/validation/test cases, and optional BM25
+  keyword queries.
+- `src/final_experiment/` has the dataset and retrieval helpers used by the
+  script and notebooks.
+- `notebooks/local_retrieval_strategies.ipynb` evaluates the local retrieval
+  baselines.
+- `notebooks/anthropic_tool_search.ipynb` evaluates Anthropic Tool Search on
+  the same case format.
+- `notebooks/tool_corpus_and_case_eda.ipynb` summarizes the generated tool
+  corpus and case files.
+- `notebooks/metadata_analysis.ipynb` joins retrieval outcomes to metadata
+  features for the paper's analysis.
+- `docs/` has draft methodology and analysis text.
+- `results/` has timestamped outputs from previous notebook runs.
+
+## Building The Data
+
+From the repo root:
 
 ```bash
 python scripts/build_tool_library_dataset.py build-all \
   --output-dir data/generated
 ```
 
-The script writes:
+That writes:
 
-- `data/generated/canonical_tool_library.json`
-- `data/generated/mappings/tool_name_mappings.json`
-- `data/generated/train/pool_<N>_cases.json`
-- `data/generated/val/pool_<N>_cases.json`
-- `data/generated/test/pool_<N>_cases.json`
-- `data/generated/manifest.json`
+```text
+data/generated/canonical_tool_library.json
+data/generated/mappings/tool_name_mappings.json
+data/generated/train/pool_<N>_cases.json
+data/generated/val/pool_<N>_cases.json
+data/generated/test/pool_<N>_cases.json
+data/generated/manifest.json
+```
 
-The split is deterministic and server-level:
+`pool_<N>` means `N` distractors plus the ground-truth target tool.
+
+Splits are deterministic at the server level:
 
 ```text
 md5(original_server_name) % 100
-train: 0-69, val: 70-84, test: 85-99
+train: 0-69
+val:   70-84
+test:  85-99
 ```
 
-All tools from the same MCP server are assigned to the same split.
+All tools from the same MCP server stay in the same split. That keeps a server
+from appearing in both tuning and evaluation data.
 
-## Decoupled Build Steps
+## Useful Build Commands
 
-Build only the canonical tool library and mappings:
+Build just the canonical library and name mappings:
 
 ```bash
 python scripts/build_tool_library_dataset.py build-library \
   --output-dir data/generated
 ```
 
-Generate only the train/val/test case files from the existing canonical
-library:
+Generate case files from an existing canonical library:
 
 ```bash
 python scripts/build_tool_library_dataset.py generate-cases \
   --output-dir data/generated \
-  --same-server-distractors 2 \
-  --distractor-counts 9 49 249
+  --same-server-distractors 6 \
+  --distractor-counts 50 250 1000 5000 10000
 ```
 
-`--same-server-distractors` requests that many distractor tools from the target
-tool's MCP server. If fewer are available, the generator uses the maximum
-available and fills the remaining distractor slots from other servers in the
-same split.
-
-`--distractor-counts` controls the requested pool sizes as number of
-distractors. Each split and pool size is written independently. For example,
-`--distractor-counts 10 25` writes:
-
-```text
-data/generated/train/pool_10_cases.json
-data/generated/train/pool_25_cases.json
-data/generated/val/pool_10_cases.json
-data/generated/val/pool_25_cases.json
-data/generated/test/pool_10_cases.json
-data/generated/test/pool_25_cases.json
-```
-
-`--max-cases-per-distractor-count` caps each individual split/pool file.
-
-If any targeted `data/generated/{train,val,test}/pool_<N>_cases.json` files
-already exist, `generate-cases` asks for confirmation before overwriting those
-specific files. Pool files for distractor counts not included in the current
-CLI call are left untouched. Use `--yes` for non-interactive runs:
-
-```bash
-python scripts/build_tool_library_dataset.py generate-cases \
-  --output-dir data/generated \
-  --same-server-distractors 2 \
-  --distractor-counts 9 49 249 \
-  --yes
-```
-
-Generate BM25 keyword queries from existing case files without regenerating
-the cases:
+Generate BM25 keyword queries for existing cases:
 
 ```bash
 python scripts/build_tool_library_dataset.py generate-bm25-keywords \
@@ -96,65 +98,38 @@ python scripts/build_tool_library_dataset.py generate-bm25-keywords \
   --bm25-keyword-output data/generated/bm25_queries.jsonl
 ```
 
-Limit keyword generation to the next 300 missing queries from existing case
-files in the default `data/generated` directory:
+For a smaller keyword-generation run:
 
 ```bash
 python scripts/build_tool_library_dataset.py generate-bm25-keywords \
+  --output-dir data/generated \
   --bm25-keyword-limit 300
 ```
 
-Generate up to 300 missing keyword queries from every split/pool combination
-and confirm the total before submitting the batch:
+Add `--yes` for non-interactive runs that may overwrite existing case files.
 
-```bash
-python scripts/build_tool_library_dataset.py generate-bm25-keywords \
-  --bm25-keyword-limit 300 \
-  --even-splits
-```
+## Running Experiments
 
-Match the Anthropic notebook batch plan exactly by generating BM25 keywords for
-the first 200 missing cases in each `train`/`val`/`test` and `50`/`250`/`1000`
-split/pool file:
+The notebooks write outputs to timestamped subdirectories under `results/`.
 
-```bash
-python scripts/build_tool_library_dataset.py generate-bm25-keywords \
-  --bm25-keyword-limit 200 \
-  --even-splits \
-  --bm25-keyword-splits train val test \
-  --bm25-keyword-pool-counts 50 250 1000
-```
+The local retrieval notebook expects `data/generated/` to contain the generated
+cases and canonical library. It evaluates:
 
-For a bounded BM25 test run, omit `--output-dir` and pass
-`--max-source-rows`; `build-all --generate-bm25-keywords` writes to
-`data/bm25_<N>` by default:
+- BM25 over the original user instruction;
+- BM25 over LLM-generated keyword queries;
+- dense embedding retrieval;
+- reciprocal-rank fusion over BM25 and embeddings; and
+- tuned linear interpolation of normalized BM25 and embedding scores.
 
-```bash
-python scripts/build_tool_library_dataset.py build-all \
-  --max-source-rows 300 \
-  --distractor-counts 1 \
-  --yes \
-  --generate-bm25-keywords
-```
+The Anthropic notebook uses the same case files, then converts each pool into
+Anthropic-compatible deferred tool definitions. It records both retrieval
+success and final tool-selection accuracy, which is useful because those are
+different failure modes.
 
-## Notebook Memory Notes
+## MCP Optimizer Comparison
 
-Pool case files can become very large. For example, a train split with hundreds
-of distractors per case can be multiple GB on disk and much larger once loaded
-as Python objects. The notebooks are configured to avoid that by default:
-
-- `POOL_DISTRACTOR_COUNT = 25`
-- `EVAL_CASE_LIMIT = 1000`
-- `TUNE_CASE_LIMIT = 500`
-
-Increase those values gradually. Avoid opening large generated JSON files in
-VSCode directly; use the notebooks, summaries, or shell tools instead.
-
-## MCP Optimizer Evaluation
-
-After cloning the full MCP Optimizer source into `final-experiment/mcp-optimizer`,
-the local retrieval notebook can call the evaluator from that `uv` project. The
-equivalent shell command is:
+The local notebook can also call the MCP Optimizer evaluator if the full MCP
+Optimizer source is available in `mcp-optimizer/`:
 
 ```bash
 cd mcp-optimizer
@@ -162,17 +137,24 @@ uv run python examples/anthropic_comparison/evaluate_final_experiment_pools.py \
   --tools-file ../data/generated/canonical_tool_library.json \
   --cases-root ../data/generated \
   --output-dir ../results/<run_id> \
-  --pool-size 25 \
+  --pool-size 250 \
   --split train \
   --split val \
   --split test \
   --reset-db
 ```
 
-The evaluator ingests the canonical tool library once, then constrains each
-query to that case's target plus distractor pool. Outputs are written under:
+Outputs are written under:
 
 ```text
 results/<run_id>/mcp_optimizer/<split>/retrieval_<N>_results.json
 results/<run_id>/mcp_optimizer/manifest.json
 ```
+
+## Notes
+
+Large pool files are expensive to load. A split with thousands of distractors
+per case can be multiple gigabytes on disk and much larger once parsed as
+Python objects. The notebooks keep limits conservative by default; increase
+pool size and case limits gradually.
+
